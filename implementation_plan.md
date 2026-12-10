@@ -5,7 +5,7 @@
 
 Prepared for the public defence of *Escaping Inequality? Domesticity in Nineteenth-Century Antwerp (1834–1912)*, University of Antwerp, 27 January 2027.
 
-Status: **draft for sign-off**. No site code gets written until you approve this plan. The open decisions are collected in §13.
+Status: **draft for sign-off, revision 2** (10 December 2026). It now takes in the three probate databases you supplied (§2.1). No site code gets written until you approve this plan. The open decisions are collected in §13.
 
 ---
 
@@ -40,7 +40,44 @@ I have read the full thesis. The material is very rich, and it also has limits t
 
 **The main limitation.** Appendix 4 measures ownership *per household*, not *per room*. A household that owns a piano did not necessarily keep it in the front room. The reconstruction is therefore a **composite**: the household's receptive repertoire, placed in its most representative room according to what Chapter 5 shows about where such objects stood. The site will say this plainly, on the room view and in the method section.
 
-**What would make it substantially better** (see §11 and §13): an export of the probate database itself (household × room label × standardised object × count × material). With that I could build each room from objects *recorded in that type of room* (voorkamer, salon, top room) instead of from household-level ownership. If you can share it, the reconstruction moves from "plausible composite" to "empirical room".
+**This limitation is now largely solved** by the databases (§2.1). Each room can be built from objects *recorded in that type of room*, not from household-level ownership.
+
+### 2.1 The probate databases (added in revision 2)
+
+You supplied the three Access databases: `DB1834-1835_JK.accdb`, `DB1880_JK.accdb` and `Databank 1912 samengevoegd.accdb`. I exported every table in full, read-only and from copies, using the Jackcess library (the open-source engine behind most Access tools). Your originals were not touched. Git ignores `*.accdb`, so the raw files can never be committed.
+
+**Structure.** All three share one model:
+
+`TblDoc` (inventory: notary, reference, date, total values, *Cluster*) → `TblHousehold` (deceased, partner, occupation, category) → `TblHouse` (street, number, owned/rented) → `TblRoom/ObjectGroup` (*RoomOrig* as the notary wrote it, *RoomStd*, *RoomUni*, floor, street/back orientation, appraisal) → `TblLot` → `TblObject` (*ObjectOrig*, *ObjectStd*, *ObjectUni* category, number, *ObjectMaterial*).
+
+| | 1835 | 1880 | 1912 |
+|---|---|---|---|
+| Inventories (`TblDoc`) | 149 | 150 | 139 |
+| Rooms / object groups | 2,138 | 2,075 | 1,503 |
+| Objects | 28,939 | 24,275 | 12,996 |
+| Objects that join to a household | 28,905 (99.9%) | 24,259 (99.9%) | to be checked (keys use the `_Nieuw` suffix) |
+| Material recorded on the object | 33% (+ 8,461 rows in `TblObjectMaterial`) | 25% | 23% |
+| **Cluster assignment** | ✅ 79 / 56 / 13 (= Table 3.2) | ✅ 81 / 49 / 19 (= Table 3.3) | ❌ **absent** |
+| Object category (`ObjectUni`) / `RoomUni` | ✅ | ✅ | ❌ empty (can be derived from `RoomStd` / `ObjectStd`) |
+
+Object totals match the thesis exactly (§3.3: means of 194, 164 and 93 objects per household).
+
+**What the databases make possible**
+
+1. **Empirical rooms.** For every household I can pick its *representative receptive room*, following Chapter 5's own definitions: a named *salon* if there is one; otherwise the *voorkamer*; otherwise the most heavily appraised domestic room (your "top room"). The composite room then shows the objects that appear in that room across the cluster. A first test on 1880 reproduces your Chapter 5 findings without any tuning:
+   - Cluster I's representative room is usually a generic *kamer* (31 of 78), a bedroom (13) or a *voorkamer* (11). Its most frequent contents are chairs (87%), a table (65%), a mirror (59%), a bedstead (46%), a mattress (45%), a commode (45%) and curtains (40%): *a sitting room that is also slept in*.
+   - Cluster II's is a *voorkamer* (17 of 49) or a *salon* (14): chairs (90%), a mirror (73%), a table (57%), a *pendule* (47%).
+   - Cluster III's is a *salon* in 16 of 19 households: chairs, a mirror, a *sofa* (63%), fauteuils, engravings, window garnitures, vases and a salon table (each 42%).
+2. **Materials from the record, not from inference**: *hout, mahonie*; *hout, eiken*; *hout, notelaar*; *zilver*; *glas*, and so on. They drive the drawings: mahogany vs oak vs walnut, real vs imitation.
+3. **The archive rooms need no scans.** Almost every case household is in the databases, room by room, in the notary's own words. For example, Bluckers's *chambre de devant* (Zurenborgstraat 51, rented; appraised at 219 fr.) reads: *un sofa; deux fauteuils; quatre chaises; carpette; suspension; deux garnitures de fenêtres; piédestal; portière; glace; deux vases; statuettes; cinq tableaux; foyer*. The next room holds oak buffets, an oak table and a gas suspension lamp, and eleven *gravures* hang in the veranda. That is enough to draw the room faithfully.
+4. **House plans per household.** The databases record which rooms existed, their floor and their street/back orientation, so the floor-plan inset can be built from real houses.
+
+**Two issues found**
+
+- **No 1912 cluster membership.** The 1912 database has no `Cluster` field, so the 1912 rooms cannot be split I/II/III from it. I need the 1912 assignments (e.g. the SPSS output: household or document id → cluster). I will not try to re-run the two-step clustering myself: it would not reproduce your exact solution, and the site must match the thesis.
+- **The databases are not identical to the Appendix 4 dataset.** Rebuilding Appendix 4 from the databases matches 227 of 297 objects (1835) and 141 of 221 (1880) within 1.5 percentage points. The rest differ, nearly always lower in the database. Examples: *barometer* (1835) appears once in the database against 61.5% of Cluster III in A4.1; *commode, lavabo-* (1880) is 37% vs 74% for Cluster III; *beeld, religieus* has no exact key. This points to a further standardisation or merging step in your analysis dataset (combined terms such as *schup, haak, tang*, spelling variants, perhaps objects recovered from lots). **Until I have that analysis dataset or its mapping, every percentage shown on the site is taken from the thesis tables**, so jury members see exactly the numbers in the book. The databases drive room composition, materials, placement and the archive rooms, and the method section says so.
+
+**Privacy.** The databases also hold children's names, causes of death, addresses and family details. None of this leaves your machine. The repository contains only derived aggregates and the handful of named case rooms that the thesis already discusses.
 
 **Terminology.** Your brief says "wealth cluster". In the thesis these are **material clusters**: Appendix 4's table titles say "wealth cluster", but Chapter 3 is explicit that the clusters are built from possessions, not wealth. Crossers such as Bluckers and Borgas are a key point. The site will use *material cluster* (I, II, III), and each cluster panel will explain how it relates to the wealth quartiles (Table 3.5). Unless you object, I will also align the appendix wording in the site's text.
 
@@ -58,14 +95,19 @@ A 3 × 3 grid of reconstructed rooms: **Cluster I / II / III × 1835 / 1880 / 19
 | **Cluster II** (traders, shopkeepers, master artisans) | *voorkamer*, best room, still mixed in use | *voorkamer* becoming *salon* (33% salons; dining rooms 16%) | *voorkamer* / *zit-eetkamer* (salons fall back to 13%; dining rooms 23%) |
 | **Cluster III** (proprietors, merchants) | *salon* or best room (salons 23%, dining rooms 46%) | *salon en suite* with the dining room (salons 84%) | *salon* (68%), next to a *salle à manger* |
 
-### 3.2 The rule: how an object enters a room
+### 3.2 The rule: how an object enters a room (revised)
 
-Default: **an object is shown when at least half of the households in that cluster and year owned at least one** (Appendix 4 "% households"). That makes the room the cluster's *majority* room, and the visual rule is easy to state.
+The room is built at **room level** from the databases (§2.1):
 
-- **Quantity** follows the mean count of owning households, rounded (e.g. Cluster III 1912 fauteuils: mean 3.22 → three fauteuils; Cluster I owners: 1.10 → one).
-- **A threshold control** (25% · 50% · 75%) lets the reader ask "what did a *substantial minority* own?" or "what was near-universal?". Objects between the chosen threshold and 50% appear *ghosted* (outline only) when the 25% setting is on.
-- **Material and finish** come from Ch. 5 evidence, not Appendix 4: rush vs cushioned vs velvet seats; mahogany → oak and walnut in 1912; textile carpet vs linoleum (linoleum never in salons); prints vs gravures vs named-artist paintings; candlestick → quinquet → petroleum suspension lamp → gas chandelier; real vs imitation bronze garniture. Every such choice carries a footnote to its page.
-- **The setting is illustrative, not data.** Ceiling height, number of window bays, wall finish and floor reflect room count and cluster in broad strokes (Tables 3.2–3.4). The site marks them as interpretive.
+1. **Representative room.** For each household: its *salon*; otherwise its *voorkamer*; otherwise its most heavily appraised domestic room (Chapter 5's "top room"). Kitchens, cellars, attics, workspaces and lists of linen, valuables or cash are excluded, as in Appendix 6.
+2. **Presence.** An object is drawn when it occurs in **at least a set share of the cluster's representative rooms**. Room-level shares are naturally lower than household-level ones (a household that owns a pendule does not always keep it in the front room), so the default threshold is calibrated in Phase 1 and proposed to you with a side-by-side preview. My expectation is **one in three rooms**, with reader options of 25% · 33% · 50% · 75%. Objects between the threshold and the next step up can be shown *ghosted*.
+3. **Quantity** is the median count in the rooms that contain the object (e.g. three fauteuils, six chairs, a pair of vases).
+4. **Material** is the material most often recorded for that object in those rooms (`ObjectMaterial`), with the Chapter 5 evidence filling gaps (velvet vs rush seats, linoleum never in salons, imitation bronze, named-artist paintings vs prints).
+5. **Fallback for 1912** until the cluster assignments arrive: the 1912 rooms use the household-level Appendix 4.3 shares (the rule of revision 1). The site never mixes the two silently; the method note for each plate says which basis it uses.
+
+**What the reader sees as numbers.** The object panel shows the **Appendix 4 household-ownership figures** (identical to the thesis), plus a second line, "found in the front room/salon in *x*% of households", from the database. Both are labelled.
+
+**The setting remains illustrative, not data,** though better grounded now. Ceiling height, window bays, wall finish and floor reflect the cluster's typical room count and the recorded orientation and floor of the representative rooms (most are ground floor, street side). The site marks them as interpretive.
 
 ### 3.3 What visibly changes (a preview from the data)
 
@@ -203,7 +245,10 @@ No Van Gogh edition reference, as you asked. The look draws on **nineteenth-cent
 │   ├── sources/               public-domain period images (see §8)
 │   └── fonts/                 self-hosted EB Garamond (no Google tracking)
 ├── scripts/
+│   ├── ExportAccess.java      read-only Access → CSV export (Jackcess)
+│   ├── build_rooms.py         room-level composition, materials, archive rooms, validation report
 │   └── extract_appendix4.py   reproducible extraction from the thesis PDF (PDF itself NOT committed)
+│   (data/raw/ — database CSV exports, git-ignored, never published)
 ├── implementation_plan.md
 ├── README.md                  how the site is built, how to cite
 └── LICENSE                    code: MIT; text & drawings: CC BY-NC 4.0 (your choice, §13)
@@ -211,7 +256,13 @@ No Van Gogh edition reference, as you asked. The look draws on **nineteenth-cent
 
 **Composition engine.** Each room state (cluster × year) has a template: a stage geometry plus named **slots** (*mantel-centre*, *mantel-flank-L/R*, *back-wall-hang-1…4*, *window-L*, *alcove*, *floor-centre*, *corner-R*, *ceiling-centre*, *side-wall-L*…). Each object definition lists its preferred slots, z-order, quantity layout (pairs on the mantel, a row of chairs, a suite around the table) and material by state. The engine picks visible objects by the threshold rule, assigns slots in priority order, and handles transitions by matching object ids between states.
 
-**Data pipeline.** `scripts/extract_appendix4.py` parses Tables A4.1–A4.3 from the PDF (already working in my scratchpad: 297 / 221 / 103 rows), merges the chapter-text figures (Tables 4.3–4.7, 5.1, 5.2, the gravure/painting/portrait shares), and writes JSON and CSV. A small hand-curated `objects.json` maps standardised terms to drawings, glosses and references. **The thesis PDF stays out of the repository** (`.gitignore`): before the defence only derived figures are public.
+**Data pipeline (revised).** There are two sources, both processed locally; only their *outputs* are committed.
+
+1. `scripts/ExportAccess.java` (Jackcess, read-only) exports each database to CSV in a git-ignored `data/raw/` folder. It runs with a Java runtime and three jars from Maven Central, all outside the repository; the README documents how to reproduce it.
+2. `scripts/build_rooms.py` joins Doc → Household → House → Room → Lot → Object, normalises terms (hyphens, spelling variants, a small reviewed mapping file `data/term_map.csv`), selects representative rooms, computes room-level shares, median counts and dominant materials per cluster and year, and builds the archive-room transcriptions. It writes `data/rooms.json`, `data/archive_rooms.json` and a **validation report** comparing database-derived household shares with Appendix 4, line by line.
+3. `scripts/extract_appendix4.py` parses Tables A4.1–A4.3 from the PDF (already working: 297 / 221 / 103 rows) and the chapter tables, and writes `data/ownership.json` and `.csv`. These are the numbers shown to readers.
+
+**Neither the thesis PDF nor the databases are ever committed** (`.gitignore`). Only aggregates and the selected case rooms are published.
 
 **Performance.** Target under 400 KB of transfer before images. Fonts are subset; the SVG library is loaded once. No frameworks, no trackers, no cookies, so no consent banner.
 
@@ -260,9 +311,24 @@ I will draft all commentary and the method text and send it to you for correctio
 
 ---
 
-## 10. Probate inventories: yes, the scans would help a great deal
+## 10. Rooms from the archive: now built from the databases
 
-Your offer to share scans is the single most valuable addition, for the **"Rooms from the archive"** section: real rooms, itemised from the source, set beside the composites. In priority order:
+**Revision 2.** The databases hold these inventories room by room in the notary's own wording, so **scans are no longer needed** to build the archive rooms. Status per household:
+
+| Household | In database | Note |
+|---|---|---|
+| Gérard Bluckers (1912) | ✅ | Front room, adjoining room, veranda, bedroom fully itemised (§2.1) |
+| Elise Lenesse, Marie Veders (1912) | ✅ ✅ | The front room / salon pair |
+| Anna Maria Stuyck (1880) | ✅ | Three matches on the name: I will pick the one matching 11775 (Belloy) no. 5945 |
+| Pierions & Marievoet (1880) | ✅ | Notary Gheysens, code 2,1,9-5935, 7 December 1880, Cluster I. **This supplies the reference missing from the thesis** |
+| Constant François Willaert (1912) | ✅ | Salle à manger, style flamand |
+| Anne Marie Kets (1835) | ✅ | |
+| Jean Baptiste Walravens | ❌ **not found** under that name in any of the three databases | Footnote 429's reference (Deckers, 1880, no. 38) leads to the inventory of **Theresia Timmermans** (1880). The footnote looks wrong, and the case may need checking before the defence |
+| Martinus de Graef, Joseph van Rijn, Brugmans, Bosschaerts | ✅ | Available if wanted |
+
+Each archive room will show a **transcription of the notary's entries** for that room (original French or Dutch, with standardised terms and an English gloss), the appraisal, and a drawing built only from those entries, stamped with its RAB reference. **Scans become optional:** a small excerpt of the handwriting beside a transcription would be a lovely touch for 2–3 rooms, if you have them and are happy to publish them.
+
+The original list below is kept for reference.
 
 | # | Household | Year | Reference (RAB, R02 Notariaat) | Why |
 |---|---|---|---|---|
@@ -288,16 +354,16 @@ Today is 10 December 2026, 48 days before the defence. Target: **feature-complet
 | Phase | Content | Representative commits |
 |---|---|---|
 | **0** | This plan, repository, `.gitignore` (PDF excluded) | `Add implementation plan` |
-| **1 · Data** | Extraction script; `ownership.json/csv`; `objects.json` mapping ~60 objects; cluster tables; a validation report comparing extracted numbers with the chapter text | `Extract Appendix 4 ownership data`, `Add object catalogue and references` |
+| **1 · Data** | Access export script; room-level build (representative rooms, shares, counts, materials); archive-room transcriptions; Appendix 4 extraction; `objects.json` mapping ~60 objects; validation report against the thesis; **threshold calibration preview sent to you** | `Add Access export and room builder`, `Extract Appendix 4 ownership data`, `Add object catalogue and references` |
 | **2 · Design system** | Typography, page grid, side notes, plate frame, colour tokens, print CSS; static text sections with placeholder copy | `Add typographic system and page layout` |
 | **3 · Drawings** | SVG object library in the engraved style: furniture, lighting, heating, wall art, textiles, devotional objects, room shells for the nine states | Several commits by object family |
 | **4 · Room engine** | Composition, threshold rule, slider, cluster doors, transitions, change ledger, object panel with dot plots, house-plan inset, permalinks, inventory view | `Room composition engine`, `Accessible year slider`, … |
 | **5 · Text** | All prose: prologue, cluster panels, nine plate commentaries, conclusion, method. **Sent to you for review** | `Draft plate commentaries` |
-| **6 · Archive rooms** | Transcribe and draw the inventories you send | One commit per room |
+| **6 · Archive rooms** | Transcribe from the databases and draw 6–8 case rooms; optional scan excerpts | One commit per room |
 | **7 · Gallery & polish** | Period images with credits; overview and comparison modes; mobile; accessibility and performance audit; cross-browser check | `Add sources gallery`, `Accessibility pass` |
 | **8 · Launch** | Make the repository public (if not already), enable Pages, final checks on the live URL, QR code (SVG and print PDF) for the defence | `Enable GitHub Pages`, `Add QR code for defence materials` |
 
-I will work through the phases without interruption once you sign off, and come back to you at two points only: the text review (Phase 5) and the archive scans (Phase 6, whenever they arrive; the rest does not wait for them).
+I will work through the phases without interruption once you sign off, and come back to you at three points only: the threshold calibration (end of Phase 1, one quick look), the text review (Phase 5), and the 1912 cluster file whenever it arrives. Nothing else waits for it: 1912 uses the Appendix 4 fallback until then.
 
 ---
 
@@ -306,7 +372,9 @@ I will work through the phases without interruption once you sign off, and come 
 | Risk | Mitigation |
 |---|---|
 | The composite room is read as a real room | A permanent caption on the stage, the "composite reconstruction" heading on the inventory view, and the method section. The archive rooms are visually distinct (an "archival" stamp, with the RAB reference) |
-| Household-level data placed in a room overstates the front room | The 50% rule plus Chapter 5's placement evidence; room-level data if you can share the database (§13) |
+| Household-level data placed in a room overstates the front room | Solved for 1835 and 1880 by room-level composition from the databases; 1912 too once the cluster file arrives |
+| Database figures differ from Appendix 4 for some objects | Reader-facing percentages always come from the thesis tables; database shares are labelled separately; the validation report lists every difference |
+| Personal data in the databases | Raw files git-ignored; only aggregates and thesis-discussed case rooms are published |
 | The 1912 recording change looks like real loss | Under-recording caveats on the affected objects (candlesticks, prints, kerosene lamps, spring mattresses, silver) |
 | Drawings look naive or inconsistent | One drawing language, a fixed perspective grid and a limited palette; I review every object against the period images; you see the first three finished plates before the other six are drawn |
 | Publishing figures before the defence | Only aggregate tables already in the thesis; no PDF in the repo; the repository stays **private** until you say otherwise (§13) |
@@ -324,11 +392,14 @@ Please answer briefly (a simple "agree" works for any item where my default is f
 3. **Terminology**: "material cluster I/II/III" rather than "wealth cluster". *Default: material cluster.*
 4. **Language**: English with Dutch notarial terms. A full Dutch translation is a toggle I can add after launch (about two extra days). *Default: English at launch, Dutch afterwards if time allows.*
 5. **Repository visibility**: create `antwerp-interiors` under your account as **private** now and make it public at launch (Pages requires it), or public from the start? *Default: private until launch.*
-6. **Database export**: can you share a CSV of the probate database (household id, year, cluster, room label, standardised object, count, material, valuation) and/or the supplementary data file deposited with the UA repository? It would make the rooms empirical rather than composite. *Optional but strongly recommended.*
-7. **Scans**: inventories #1–8 in §10, in that order of priority, plus the Pierions reference. May excerpts of the scans be shown on the site, or transcriptions only?
+6. **Databases** (received). Three follow-ups:
+   a. **1912 cluster membership**: the file linking each 1912 inventory (DocID, or notary + reference) to cluster 1/2/3. *Needed for room-level 1912 plates.*
+   b. **The analysis dataset behind Appendix 4** (or its term-merging step), so database-derived figures match the thesis exactly. *Optional; without it the thesis tables remain the source for every displayed number.*
+   c. **Room-level rule** (§3.2): representative room = salon → voorkamer → top room, with the threshold calibrated on a preview you approve. *Default: agree.*
+7. **Scans**: no longer required. Optional: scan excerpts for 2–3 archive rooms (Bluckers, Lenesse, Pierions) to show the handwriting. Transcriptions only is fine.
 8. **Images**: may I download the ~10 public-domain images listed in §8 from Wikimedia Commons into the repository (each about 0.3–1 MB after resizing)?
 9. **Licence**: code MIT; text and drawings CC BY-NC 4.0? Or "all rights reserved", matching the thesis disclaimer?
 10. **Credit lines**: may the colophon name your supervisors (Blondé, Van Damme, Saelens) and Britt Denis (1835/1880 samples)? Anything to add?
-11. **Data check**: the Walravens footnote (1880 vs 1912) is flagged in §10; useful for your own errata list.
+11. **Errata for your own list.** (a) Walravens: not in the databases under that name, and fn. 429 (Deckers, 1880, no. 38) is Theresia Timmermans's inventory. (b) The Pierions reference, missing from the thesis, is Gheysens, 2,1,9-5935 (7 December 1880).
 
 Once you approve (with any changes), I start Phase 1 immediately.
