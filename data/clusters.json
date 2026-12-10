@@ -1,0 +1,305 @@
+{
+ "1835": {
+  "1": {
+   "n": 79,
+   "rooms": 4.5,
+   "movables_median": 750,
+   "objects_mean": 371,
+   "luxury_index": 1.53,
+   "mci": 476,
+   "servants": 11,
+   "salon": 0,
+   "dining": 0,
+   "bedroom": 5,
+   "kitchen": 29,
+   "property": 39,
+   "property_known": 79,
+   "occupations": [
+    [
+     "Local services & food industries",
+     15
+    ],
+    [
+     "Consumer durables",
+     13
+    ],
+    [
+     "Trade & Retail",
+     13
+    ],
+    [
+     "Tools & construction",
+     11
+    ]
+   ]
+  },
+  "2": {
+   "n": 56,
+   "rooms": 11.7,
+   "movables_median": 3249,
+   "objects_mean": 940,
+   "luxury_index": 3.38,
+   "mci": 1086,
+   "servants": 66,
+   "salon": 9,
+   "dining": 12,
+   "bedroom": 12,
+   "kitchen": 86,
+   "property": 70,
+   "property_known": 56,
+   "occupations": [
+    [
+     "Trade & Retail",
+     23
+    ],
+    [
+     "Proprietors",
+     14
+    ],
+    [
+     "Local services & food industries",
+     14
+    ],
+    [
+     "Clerks & Civil Servants",
+     12
+    ]
+   ]
+  },
+  "3": {
+   "n": 13,
+   "rooms": 30.5,
+   "movables_median": 16388,
+   "objects_mean": 2433,
+   "luxury_index": 4.85,
+   "mci": 2481,
+   "servants": 100,
+   "salon": 23,
+   "dining": 46,
+   "bedroom": 69,
+   "kitchen": 92,
+   "property": 85,
+   "property_known": 13,
+   "occupations": [
+    [
+     "Proprietors",
+     54
+    ],
+    [
+     "Trade & Retail",
+     15
+    ],
+    [
+     "No Occupation",
+     8
+    ],
+    [
+     "Local services & food industries",
+     8
+    ]
+   ]
+  }
+ },
+ "1880": {
+  "1": {
+   "n": 81,
+   "rooms": 5.5,
+   "movables_median": 1259,
+   "objects_mean": 309,
+   "luxury_index": 1.27,
+   "mci": 514,
+   "servants": 7,
+   "salon": 1,
+   "dining": 2,
+   "bedroom": 35,
+   "kitchen": 62,
+   "property": 44,
+   "property_known": 71,
+   "occupations": [
+    [
+     "Local services & food industries",
+     21
+    ],
+    [
+     "Trade & Retail",
+     21
+    ],
+    [
+     "No Occupation",
+     11
+    ],
+    [
+     "Tools & construction",
+     10
+    ]
+   ]
+  },
+  "2": {
+   "n": 49,
+   "rooms": 11.3,
+   "movables_median": 4230,
+   "objects_mean": 934,
+   "luxury_index": 3.02,
+   "mci": 1020,
+   "servants": 33,
+   "salon": 33,
+   "dining": 16,
+   "bedroom": 69,
+   "kitchen": 90,
+   "property": 82,
+   "property_known": 44,
+   "occupations": [
+    [
+     "Trade & Retail",
+     31
+    ],
+    [
+     "No Occupation",
+     22
+    ],
+    [
+     "Local services & food industries",
+     18
+    ],
+    [
+     "Tools & construction",
+     8
+    ]
+   ]
+  },
+  "3": {
+   "n": 19,
+   "rooms": 15.9,
+   "movables_median": 8459,
+   "objects_mean": 1088,
+   "luxury_index": 5.42,
+   "mci": 1813,
+   "servants": 95,
+   "salon": 84,
+   "dining": 68,
+   "bedroom": 84,
+   "kitchen": 95,
+   "property": 68,
+   "property_known": 19,
+   "occupations": [
+    [
+     "Trade & Retail",
+     37
+    ],
+    [
+     "Proprietors",
+     21
+    ],
+    [
+     "No Occupation",
+     16
+    ],
+    [
+     "Clerks & Civil Servants",
+     16
+    ]
+   ]
+  }
+ },
+ "1912": {
+  "1": {
+   "n": 46,
+   "rooms": 3.6,
+   "movables_median": 833,
+   "objects_mean": 77,
+   "luxury_index": 0.74,
+   "mci": 256,
+   "servants": 2,
+   "salon": 9,
+   "dining": 4,
+   "bedroom": 48,
+   "kitchen": 65,
+   "property": 73,
+   "property_known": 33,
+   "occupations": [
+    [
+     "Local services & food industries",
+     24
+    ],
+    [
+     "Tools & construction",
+     16
+    ],
+    [
+     "Trade & Retail",
+     13
+    ],
+    [
+     "Clerks & Civil Servants",
+     11
+    ]
+   ]
+  },
+  "2": {
+   "n": 48,
+   "rooms": 6.8,
+   "movables_median": 1783,
+   "objects_mean": 185,
+   "luxury_index": 1.9,
+   "mci": 453,
+   "servants": 4,
+   "salon": 12,
+   "dining": 23,
+   "bedroom": 54,
+   "kitchen": 94,
+   "property": 71,
+   "property_known": 38,
+   "occupations": [
+    [
+     "Trade & Retail",
+     25
+    ],
+    [
+     "Local services & food industries",
+     17
+    ],
+    [
+     "No Occupation",
+     12
+    ],
+    [
+     "Clerks & Civil Servants",
+     10
+    ]
+   ]
+  },
+  "3": {
+   "n": 44,
+   "rooms": 13.2,
+   "movables_median": 4164,
+   "objects_mean": 489,
+   "luxury_index": 3.95,
+   "mci": 807,
+   "servants": 32,
+   "salon": 68,
+   "dining": 57,
+   "bedroom": 64,
+   "kitchen": 95,
+   "property": 91,
+   "property_known": 33,
+   "occupations": [
+    [
+     "Trade & Retail",
+     32
+    ],
+    [
+     "No Occupation",
+     16
+    ],
+    [
+     "Other",
+     14
+    ],
+    [
+     "Clerks & Civil Servants",
+     14
+    ]
+   ]
+  }
+ }
+}

@@ -955,7 +955,7 @@
      {
       "orig": "Glace entre fenetro evec petite evurole ouverture marbre",
       "std": "?",
-      "n": NaN,
+      "n": null,
       "material": null,
       "concepts": [
        "mirror"

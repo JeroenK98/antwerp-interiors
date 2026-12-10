@@ -1,0 +1,151 @@
+/* ==========================================================================
+   The engraved plate: ink line, hatching, and muted material washes
+   ========================================================================== */
+
+.plate-svg { display: block; width: 100%; height: auto; background: var(--paper); }
+.plate-svg path, .plate-svg circle, .plate-svg ellipse, .plate-svg rect, .plate-svg line { vector-effect: non-scaling-stroke; }
+
+/* --- line work ---------------------------------------------------------- */
+.plate-svg .f      { stroke: var(--ink); stroke-width: 1.05; stroke-linejoin: round; }
+.plate-svg .ln     { fill: none; stroke: var(--ink); stroke-width: 1.0; stroke-linecap: round; stroke-linejoin: round; }
+.plate-svg .ln2    { fill: none; stroke: var(--ink); stroke-width: 0.7; stroke-linecap: round; stroke-linejoin: round; opacity: .85; }
+.plate-svg .ln3    { fill: none; stroke: var(--ink); stroke-width: 0.5; opacity: .5; stroke-linecap: round; }
+.plate-svg .ln-thick { fill: none; stroke: var(--ink); stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
+.plate-svg .ln-leg   { fill: none; stroke: var(--ink); stroke-width: 3.2; stroke-linecap: round; }
+.plate-svg .ln-iron  { fill: none; stroke: #2f2b27; stroke-width: 2.6; stroke-linecap: round; stroke-linejoin: round; }
+.plate-svg .ln-iron-thin { fill: none; stroke: #2f2b27; stroke-width: 1.2; }
+.plate-svg .ln-pipe  { fill: none; stroke: #6d5a33; stroke-width: 3.2; stroke-linecap: round; stroke-linejoin: round; }
+.plate-svg .ln-light { fill: none; stroke: #8a8178; stroke-width: 0.7; }
+.plate-svg .ln-corpus{ fill: none; stroke: #d8cdb4; stroke-width: 2.4; stroke-linecap: round; }
+.plate-svg .ln-leaf  { fill: none; stroke: #5d6a4a; stroke-width: 2.4; stroke-linecap: round; }
+.plate-svg .gilt-line{ stroke: #9c7f3c; }
+.plate-svg .wood-edge{ stroke: #4a3326; }
+.plate-svg .chain    { fill: none; stroke: var(--ink); stroke-width: 1.2; stroke-dasharray: 2.5 2; }
+.plate-svg .glint    { fill: none; stroke: #fff; stroke-width: 1.4; opacity: .55; }
+.plate-svg .dome     { fill: rgba(235, 240, 238, .18); stroke: #7d8584; stroke-width: .8; }
+.plate-svg .vig      { fill: none; stroke: var(--ink); stroke-width: .6; opacity: .6; }
+.plate-svg .vig-bg   { opacity: .6; }
+.plate-svg .tuft     { fill: var(--ink); opacity: .6; stroke: none; }
+.plate-svg .baro     { stroke: #6b4e3d; stroke-linecap: round; }
+.plate-svg .cane     { fill: url(#p-cane); stroke: none; }
+.plate-svg .lace     { fill: url(#p-lace); stroke: var(--ink); stroke-width: .5; opacity: .9; }
+.plate-svg .floor-shadow { fill: url(#h-shadow); stroke: none; }
+
+/* --- hatching overlays ------------------------------------------------------ */
+.plate-svg .hatch    { stroke: none; pointer-events: none; }
+.plate-svg .sh1      { fill: url(#h1); }
+.plate-svg .sh2      { fill: url(#h2); }
+.plate-svg .sh3      { fill: url(#h3); }
+
+/* --- architecture ------------------------------------------------------------ */
+.plate-svg .ceiling  { fill: #efe9dc; stroke: var(--ink); stroke-width: 1; }
+.plate-svg .wall     { stroke: var(--ink); stroke-width: 1; }
+.plate-svg .w-lime   { fill: #ece4d2; }
+.plate-svg .w-paper1 { fill: url(#p-paper1); }
+.plate-svg .w-paper2 { fill: url(#p-paper2); }
+.plate-svg .w-paper3 { fill: url(#p-paper3); }
+.plate-svg .side-l   { filter: url(#dim1); }
+.plate-svg .side-r   { filter: url(#dim2); }
+.plate-svg .dado     { fill: #cdbb98; stroke: var(--ink); stroke-width: .8; }
+.plate-svg .skirting { fill: #b9a582; stroke: var(--ink); stroke-width: .7; }
+.plate-svg .floor    { stroke: var(--ink); stroke-width: 1; }
+.plate-svg .fl-boards  { fill: #cdb48d; }
+.plate-svg .fl-parquet { fill: #b99a70; }
+.plate-svg .fl-tiles   { fill: #cbb89a; }
+.plate-svg .fl-lino    { fill: #b7ad8f; }
+.plate-svg .tile-l   { fill: #d8c8aa; stroke: #8b7a62; stroke-width: .4; }
+.plate-svg .tile-d   { fill: #9d6e5a; stroke: #6d4c3e; stroke-width: .4; }
+.plate-svg .lino-dot { fill: #8f8466; stroke: none; opacity: .55; }
+.plate-svg .glass    { fill: url(#g-window); stroke: var(--ink); stroke-width: 1; }
+
+/* --- materials (washes) ------------------------------------------------------ */
+.plate-svg .m-deal       { fill: #d6c29c; }
+.plate-svg .m-paint      { fill: #ddd3bd; }
+.plate-svg .m-door       { fill: #d2c4a3; }
+.plate-svg .m-door2      { fill: #cbbb98; stroke: var(--ink); stroke-width: .6; }
+.plate-svg .m-reveal     { fill: #e1d9c6; }
+.plate-svg .m-sill       { fill: #c9bc9f; }
+.plate-svg .m-oak        { fill: #b99e6e; }
+.plate-svg .m-mahog      { fill: #94604b; }
+.plate-svg .m-cherry     { fill: #a7735a; }
+.plate-svg .m-walnut     { fill: #7f6550; }
+.plate-svg .m-rosewood   { fill: #6a4436; }
+.plate-svg .m-ebony      { fill: #322b27; }
+.plate-svg .m-iron       { fill: #45403b; }
+.plate-svg .m-steel      { fill: #8d8a85; }
+.plate-svg .m-japan      { fill: #2e2a27; }
+.plate-svg .m-brass      { fill: #c6a75e; }
+.plate-svg .m-gilt       { fill: #c9ab62; }
+.plate-svg .m-gilt-thin  { fill: #c9ab62; }
+.plate-svg .m-bronze     { fill: #8a6f45; }
+.plate-svg .m-silver     { fill: #c9c7c0; }
+.plate-svg .m-pewter     { fill: #a8a59b; }
+.plate-svg .m-tole       { fill: #4d4238; }
+.plate-svg .m-blackframe { fill: #3a332d; }
+.plate-svg .m-marble     { fill: #e9e4d9; }
+.plate-svg .m-blackmarble{ fill: #3c3835; }
+.plate-svg .m-stone      { fill: #9a9a93; }
+.plate-svg .m-tile       { fill: #a8735f; }
+.plate-svg .m-soot       { fill: #2a2622; }
+.plate-svg .m-flame      { fill: #e0a050; stroke: #b0662c; stroke-width: .8; }
+.plate-svg .m-rush       { fill: #ccb478; }
+.plate-svg .m-cane       { fill: #d9c48d; }
+.plate-svg .m-velvet     { fill: #8f4f48; }
+.plate-svg .m-silk       { fill: #7f8d6c; }
+.plate-svg .m-horsehair  { fill: #3f3a35; }
+.plate-svg .m-moquette   { fill: #7b6a52; }
+.plate-svg .m-leather    { fill: #6d4a35; }
+.plate-svg .m-linen      { fill: #f1ebdf; }
+.plate-svg .m-spread     { fill: #e5dccb; }
+.plate-svg .m-spread2    { fill: #d9cfbb; }
+.plate-svg .m-chintz     { fill: url(#p-chintz); }
+.plate-svg .m-curtain    { fill: #ebe3d3; }
+.plate-svg .m-curtain-cotton { fill: url(#p-check); }
+.plate-svg .m-damask     { fill: url(#p-damask); }
+.plate-svg .m-portiere   { fill: #7d4a43; }
+.plate-svg .m-tablecarpet{ fill: url(#p-tablecarpet); }
+.plate-svg .m-oilcloth   { fill: #c9c2a8; }
+.plate-svg .m-carpet     { fill: #8d5a4b; }
+.plate-svg .m-carpet-field { fill: url(#p-carpet); }
+.plate-svg .m-carpet2    { fill: #6f6a50; }
+.plate-svg .m-carpet2-field { fill: url(#p-carpet2); }
+.plate-svg .m-mat        { fill: #c4ac78; }
+.plate-svg .carpet-motif { fill: none; stroke: #e3cfa9; stroke-width: .8; opacity: .7; }
+.plate-svg .m-mirror     { fill: url(#g-mirror); }
+.plate-svg .m-vitrine    { fill: #d9dbd2; }
+.plate-svg .m-glass      { fill: rgba(222, 232, 228, .65); }
+.plate-svg .m-crystal    { fill: rgba(236, 243, 242, .85); }
+.plate-svg .m-gasglobe   { fill: rgba(240, 238, 226, .9); }
+.plate-svg .m-shade      { fill: #eee5cf; }
+.plate-svg .m-wax        { fill: #f4eedd; }
+.plate-svg .m-porcelain  { fill: #f3efe6; }
+.plate-svg .m-faience    { fill: #e8e4da; }
+.plate-svg .m-terracotta { fill: #b7714f; }
+.plate-svg .m-plaster    { fill: #eee8da; }
+.plate-svg .m-dial       { fill: #f5f0e2; }
+.plate-svg .m-canvas     { fill: #9e8e6d; }
+.plate-svg .m-paper      { fill: #efe8d8; }
+.plate-svg .m-ivory      { fill: #f2ead6; }
+.plate-svg .m-binding    { fill: #7a4a3a; }
+.plate-svg .m-binding2   { fill: #4f5a44; }
+.plate-svg .m-silk-fret  { fill: #9a5a4f; }
+.plate-svg .m-needlework { fill: url(#p-needle); }
+.plate-svg .m-flower     { fill: #b9786a; }
+.plate-svg .m-bird       { fill: #c9a845; }
+.plate-svg .m-umbrella   { fill: #3b3a37; }
+.plate-svg .m-wool       { fill: #4e4740; }
+.plate-svg .m-baize      { fill: #536b4c; }
+
+/* --- objects: interaction ---------------------------------------------------- */
+.plate-svg .obj { transition: opacity .55s ease; cursor: pointer; }
+.plate-svg .obj.entering { opacity: 0; }
+.plate-svg .obj.leaving  { opacity: 0; pointer-events: none; }
+.plate-svg .obj:hover .f, .plate-svg .obj.is-hover .f, .plate-svg .obj:focus-visible .f { stroke: var(--accent); stroke-width: 1.6; }
+.plate-svg .obj:hover .ln, .plate-svg .obj.is-hover .ln { stroke: var(--accent); }
+.plate-svg .obj.is-selected .f { stroke: var(--accent); stroke-width: 1.9; }
+.plate-svg .obj:focus { outline: none; }
+.plate-svg .static { pointer-events: none; }
+
+@media (prefers-reduced-motion: reduce) {
+  .plate-svg .obj { transition: none; }
+}

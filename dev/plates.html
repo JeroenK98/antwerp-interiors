@@ -1,0 +1,19 @@
+<!doctype html><html><head><meta charset="utf-8"><title>Plates test</title>
+<style>:root{--paper:#F5F0E6;--ink:#26221D;--accent:#7A2E28} body{margin:0;background:#ddd;font:14px Georgia} .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;padding:6px} figure{margin:0;background:var(--paper)} figcaption{padding:4px 8px} .big{width:100%}</style>
+<link rel="stylesheet" href="../css/room.css"></head><body>
+<div id="one"></div><div class="grid" id="grid"></div>
+<script type="module">
+import { Stage } from '../js/stage.js';
+const data = await (await fetch('../data/objects.json')).json();
+const q = new URLSearchParams(location.search);
+const t = Number(q.get('t') || 33);
+if (q.get('y')) {
+  const svg = document.createElementNS('http://www.w3.org/2000/svg','svg'); svg.classList.add('plate-svg'); document.getElementById('one').append(svg);
+  const st = new Stage(svg, data, {}); const r = st.render(q.get('y'), q.get('c'), t, {instant:true});
+  const cap = document.createElement('pre'); cap.textContent = Object.keys(r.selection).join(', ') + '\nnot drawn: ' + r.notDrawn.join(', '); document.getElementById('one').append(cap);
+} else for (const c of ['1','2','3']) for (const y of ['1835','1880','1912']) {
+  const fig = document.createElement('figure'); const svg = document.createElementNS('http://www.w3.org/2000/svg','svg'); svg.classList.add('plate-svg');
+  fig.append(svg); const cap=document.createElement('figcaption'); cap.textContent = `${y} · cluster ${c}`; fig.append(cap); document.getElementById('grid').append(fig);
+  try { const st = new Stage(svg, data, {interactive:false}); const r = st.render(y, c, t, {instant:true}); cap.textContent += ' — not drawn: ' + r.notDrawn.join(', '); } catch(e) { cap.textContent += ' ERROR ' + e.message; console.error(e); }
+}
+</script></body></html>

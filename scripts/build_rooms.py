@@ -28,7 +28,7 @@ def clean_number(n):
         n = float(n)
     except (TypeError, ValueError):
         return None
-    if n in CODES_UNKNOWN or n <= 0:
+    if n != n or n in CODES_UNKNOWN or n <= 0:  # NaN, coded or empty
         return None
     return n
 
