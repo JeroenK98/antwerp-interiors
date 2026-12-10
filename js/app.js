@@ -8,7 +8,7 @@ const $ = (s, el = document) => el.querySelector(s);
 const esc = (s) => String(s ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const cleanMat = (k) => String(k).replace(/^[,;.\s]+|[,;.\s]+$/g, '').replace(/\s*\.\s*/g, ', ');
 const pct = (v) => (v == null ? '–' : v < 1 && v > 0 ? '<1' : Math.round(v));
-const THRESHOLDS = [25, 33, 50, 75];
+const THRESHOLDS = [25, 33, 50];
 const CLUSTER_NAMES = { 1: 'Modest', 2: 'Middling', 3: 'Ample' };
 const NUM = ['no', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten', 'eleven', 'twelve'];
 const ROOM_KIND = { salon: 'salon', front: 'voorkamer (front room)', dining: 'dining room', room: 'other living room (kamer)', bedroom: 'room entered as a bedroom' };
@@ -56,7 +56,6 @@ async function init() {
   buildArchive();
   buildRoomTypes();
   buildGapCharts();
-  buildGallery();
   observeNav();
 }
 
@@ -143,7 +142,7 @@ function buildThreshold() {
     const b = document.createElement('button');
     b.type = 'button';
     b.dataset.t = t;
-    b.textContent = t === 33 ? 'a third' : t === 25 ? 'a quarter' : t === 50 ? 'half' : 'three quarters';
+    b.textContent = t === 33 ? 'a third' : t === 25 ? 'a quarter' : 'half';
     b.addEventListener('click', () => setState({ t }));
     el.appendChild(b);
   }
@@ -492,13 +491,6 @@ function buildGapCharts() {
     return `<figure class="gapchart" style="margin:0"><h4>${en} <span class="nl" style="color:var(--ink-3);font-size:.9em">(${nl})</span></h4><p class="t">Per cent of households owning one</p>${s}</figure>`;
   }).join('');
   $('#gapcharts').innerHTML = html + `<p class="legend-c" style="grid-column:1/-1;justify-content:center"><span class="k1">Cluster I</span><span class="k2">Cluster II</span><span class="k3">Cluster III</span><span style="color:var(--ink-3)">Source: Tables A4.1–A4.3.</span></p>`;
-}
-
-// ------------------------------------------------------------------ gallery
-async function buildGallery() {
-  let items = [];
-  try { items = await load('gallery.json'); } catch { /* gallery not yet available */ }
-  $('#gallery').innerHTML = items.map((g) => `<figure><a href="${esc(g.page)}"><img src="assets/sources/${esc(g.img)}" alt="${esc(g.alt)}" width="${g.w}" height="${g.h}" loading="lazy" decoding="async"></a><figcaption><span>${esc(g.artist)}</span>, <span class="w">${esc(g.title)}</span>, ${esc(g.date)}. ${esc(g.note || '')}<span class="cr">${esc(g.collection)} · ${esc(g.licence)}, via Wikimedia Commons</span></figcaption></figure>`).join('');
 }
 
 // ------------------------------------------------------------------ navigation state

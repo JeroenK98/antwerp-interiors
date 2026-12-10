@@ -284,13 +284,6 @@ table.data .sub { color: var(--ink-3); font-size: .85em; }
 .gapchart h4 { margin: 0 0 .1rem; font-weight: 400; font-style: italic; font-size: 1rem; }
 .gapchart .t { font-size: .78rem; color: var(--ink-3); margin: 0 0 .3rem; }
 
-/* --- gallery ------------------------------------------------------------------------ */
-.gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(17rem, 1fr)); gap: 2rem 1.6rem; max-width: 76rem; margin: 0 auto; }
-.gallery figure { margin: 0; }
-.gallery img { width: 100%; height: auto; display: block; border: 1px solid var(--rule); background: var(--paper-2); }
-.gallery figcaption { font-size: .85rem; margin-top: .5rem; line-height: 1.4; }
-.gallery figcaption .w { font-style: italic; }
-.gallery figcaption .cr { display: block; color: var(--ink-3); font-size: .78rem; margin-top: .2rem; }
 
 /* --- colophon ------------------------------------------------------------------------ */
 .colophon { font-size: .9rem; }

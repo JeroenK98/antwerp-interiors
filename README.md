@@ -13,7 +13,6 @@ Nine reconstructed front rooms from 435 Antwerp probate inventories: three mater
 | `js/content.js` | Plate commentaries and archive-room texts |
 | `data/` | Derived, aggregate figures only (see below) |
 | `scripts/` | The Python pipeline that produces `data/` from the probate databases |
-| `assets/sources/` | Public-domain paintings (KMSKA, via Wikimedia Commons) |
 
 ## Data
 
@@ -40,4 +39,4 @@ python3 scripts/build_clusters.py
 
 ## Licence
 
-Code: MIT (see `LICENSE`). Text, plate drawings and derived data: © Jeroen Kole, all rights reserved. EB Garamond: SIL Open Font Licence (`assets/fonts/OFL.txt`). Paintings: public domain / CC0, credited on the page.
+Code: MIT (see `LICENSE`). Text, plate drawings and derived data: © Jeroen Kole, all rights reserved. EB Garamond: SIL Open Font Licence (`assets/fonts/OFL.txt`).
