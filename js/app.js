@@ -6,6 +6,7 @@ import { PLATES, CASES, ROMAN, YEARS, PLATE_NO, PLATE_ROMAN, GROUP_NAMES, NOTES 
 
 const $ = (s, el = document) => el.querySelector(s);
 const esc = (s) => String(s ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+const cleanMat = (k) => String(k).replace(/^[,;.\s]+|[,;.\s]+$/g, '').replace(/\s*\.\s*/g, ', ');
 const pct = (v) => (v == null ? '–' : v < 1 && v > 0 ? '<1' : Math.round(v));
 const THRESHOLDS = [25, 33, 50, 75];
 const CLUSTER_NAMES = { 1: 'Modest', 2: 'Middling', 3: 'Ample' };
@@ -222,7 +223,6 @@ function ledger(y, c, t) {
   const link = (id) => `<button type="button" class="obj-link" data-id="${id}">${esc(OBJ[id].en.toLowerCase())}</button>`;
   let plus = Object.keys(b).filter((id) => !a[id]);
   let minus = Object.keys(a).filter((id) => !b[id]);
-  if (y === '1835' && c === '1') [plus, minus] = [[], plus.length ? [] : []];
   const sortBy = (sel) => (p, q) => sel[q].share - sel[p].share;
   plus.sort(sortBy(b)); minus.sort(sortBy(a));
   let html = '';
@@ -254,7 +254,7 @@ function inventoryText(y, c, room) {
   const items = ids.map((id) => {
     const o = OBJ[id], p = sel[id];
     const n = p.count && p.count > 1 && /s$/.test(o.en) ? words(p.count) + ' ' : '';
-    const mats = Object.keys(p.materials || {}).slice(0, 2).join('; ');
+    const mats = Object.keys(p.materials || {}).slice(0, 2).map(cleanMat).join('; ');
     return `<li>${n ? n.charAt(0).toUpperCase() + n.slice(1) : ''}${n ? o.en.toLowerCase() : o.en} <span class="nl">(${esc(o.nl)})</span>${mats ? ` <span class="gl">— recorded as ${esc(mats)}</span>` : ''} <span class="gl">· ${pct(p.share)}% of rooms</span></li>`;
   });
   return `<p class="inv-head">Plate ${PLATE_ROMAN[PLATE_NO(y, c) - 1]} · Cluster ${ROMAN[c]} · ${y}</p><p class="inv-warn">Composite reconstruction: not a transcription of any inventory. Each line is an object recorded in at least ${state.t} per cent of the cluster’s representative rooms, with the materials the notaries most often noted.</p><ol>${items.join('')}</ol>`;
@@ -283,7 +283,7 @@ function openSheet(id, keep = false) {
   if (here) {
     h += `<p>In Plate ${PLATE_ROMAN[PLATE_NO(y, c) - 1]} (Cluster ${ROMAN[c]}, ${y}) this object was recorded in <b>${pct(here.share)} per cent</b> of the representative rooms (${here.rooms} of ${DATA.rooms_n[y][c]})${here.count > 1 ? `, usually ${words(here.count)} to a room` : ''}.</p>`;
     const m = Object.entries(here.materials || {});
-    if (m.length) h += `<p class="note">Materials noted: ${m.map(([k, n]) => `<i>${esc(k.replace(/^[,;.\s]+|[,;.\s]+$/g, '').replace(/\./g, ', '))}</i> (${n})`).join(', ')}.</p>`;
+    if (m.length) h += `<p class="note">Materials noted: ${m.map(([k, n]) => `<i>${esc(cleanMat(k))}</i> (${n})`).join(', ')}.</p>`;
     if (here.orig?.length) h += `<p class="orig">As the notaries wrote it: ${here.orig.slice(0, 5).map((w) => `<span>${esc(w)}</span>`).join('; ')}.</p>`;
   } else {
     h += `<p>Not recorded in the representative rooms of Cluster ${ROMAN[c]} in ${y}.</p>`;
