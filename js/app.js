@@ -283,7 +283,7 @@ function openSheet(id, keep = false) {
   if (here) {
     h += `<p>In Plate ${PLATE_ROMAN[PLATE_NO(y, c) - 1]} (Cluster ${ROMAN[c]}, ${y}) this object was recorded in <b>${pct(here.share)} per cent</b> of the representative rooms (${here.rooms} of ${DATA.rooms_n[y][c]})${here.count > 1 ? `, usually ${words(here.count)} to a room` : ''}.</p>`;
     const m = Object.entries(here.materials || {});
-    if (m.length) h += `<p class="note">Materials noted: ${m.map(([k, n]) => `<i>${esc(k)}</i> (${n})`).join(', ')}.</p>`;
+    if (m.length) h += `<p class="note">Materials noted: ${m.map(([k, n]) => `<i>${esc(k.replace(/^[,;.\s]+|[,;.\s]+$/g, '').replace(/\./g, ', '))}</i> (${n})`).join(', ')}.</p>`;
     if (here.orig?.length) h += `<p class="orig">As the notaries wrote it: ${here.orig.slice(0, 5).map((w) => `<span>${esc(w)}</span>`).join('; ')}.</p>`;
   } else {
     h += `<p>Not recorded in the representative rooms of Cluster ${ROMAN[c]} in ${y}.</p>`;

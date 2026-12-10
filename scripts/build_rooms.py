@@ -258,7 +258,6 @@ def build_archive():
         out.append({
             "key": case["key"], "year": y, "cluster": int(r0.cluster),
             "deceased": f"{r0.firstname} {r0.surname}", "occupation": r0.occupation if isinstance(r0.occupation, str) else None,
-            "partner": None if not isinstance(r0.surname_p, str) else f"{r0.firstname_p} {r0.surname_p}",
             "partner_occupation": r0.occupation_p if isinstance(r0.occupation_p, str) else None,
             "street": r0.street, "notary": r0.notary, "code": r0.code,
             "reference": r0.reference if isinstance(r0.reference, str) else None, "date": str(r0.date)[:10],

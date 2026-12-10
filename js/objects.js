@@ -900,7 +900,7 @@ export function curtains(a, span, v) {
   const P = project;
   const [z0, z1] = span;
   const y1 = a.h - 0.3, y0 = v.long ? 0.02 : 0.8;
-  const x = 2.5 - 0.06;
+  const x = 2.5 - 0.1;
   let s = '';
   if (v.lace) {
     // lace store across the glass
@@ -909,8 +909,8 @@ export function curtains(a, span, v) {
   }
   if (v.drapes !== false) {
     for (const side of [0, 1]) {
-      const za = side === 0 ? z0 - 0.22 : z1 + 0.22;
-      const zb = side === 0 ? z0 + (v.tied ? 0.1 : 0.32) : z1 - (v.tied ? 0.1 : 0.32);
+      const za = side === 0 ? z0 - 0.34 : z1 + 0.34;
+      const zb = side === 0 ? z0 + (v.tied ? 0.26 : 0.4) : z1 - (v.tied ? 0.26 : 0.4);
       const folds = 5;
       const top = [], bottom = [];
       for (let i = 0; i <= folds * 2; i++) {
@@ -927,7 +927,7 @@ export function curtains(a, span, v) {
         let z = zb;
         if (tie) {
           const d = Math.abs(y - tie);
-          z = za + (zb - za) * Math.min(1, 0.25 + 0.75 * Math.min(1, d / 0.9));
+          z = za + (zb - za) * Math.min(1, 0.45 + 0.55 * Math.min(1, d / 0.9));
         }
         edge.push([x, y, z + (side === 0 ? 1 : -1) * 0.02 * Math.sin(j * 1.3)]);
       }

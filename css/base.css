@@ -308,3 +308,11 @@ footer.foot .orn { display: block; margin-bottom: .6rem; color: var(--ink-3); }
   a { color: var(--ink); text-decoration: none; }
   .plates-grid { grid-template-columns: auto repeat(3, 1fr); }
 }
+
+/* threshold control: keep labels whole, let the row wrap on narrow screens */
+.seg { display: inline-flex; flex-wrap: wrap; max-width: 100%; }
+.seg button { white-space: nowrap; }
+@media (max-width: 40em) {
+  .room-tools .seg { display: flex; margin: .4rem 0; }
+  .room-tools .seg button { flex: 1 1 auto; padding-left: .5rem; padding-right: .5rem; }
+}
