@@ -129,7 +129,7 @@ def main():
     (OUT / "validation.md").write_text("\n".join(report) + "\n")
 
 
-if __name__ == "__main__" and "--objects" not in sys.argv:
+if __name__ == "__main__" and len(sys.argv) == 1:
     main()
 
 
@@ -208,3 +208,71 @@ def build_objects():
 
 if __name__ == "__main__" and "--objects" in sys.argv:
     build_objects()
+
+
+# ====================================================================== archive rooms
+# Households discussed in the thesis; one or two rooms drawn from each, in the notary's words.
+ARCHIVE = [
+    {"key": "bluckers", "year": "1912", "doc": "61_Jeroen", "rooms": ["dans la chambre de devant", "chambre a cote"]},
+    {"key": "lenesse", "year": "1912", "doc": "9_Blijke", "rooms": ["In de voorkamer beneden"]},
+    {"key": "veders", "year": "1912", "doc": "7_Blijke", "rooms": ["res de chaussée salon", "salle à manger"]},
+    {"key": "willaert", "year": "1912", "doc": "18_Jeroen", "rooms": ["salle a manger, style flamand", "salon du rez de chaussée"]},
+    {"key": "stuyck", "year": "1880", "doc": "36", "rooms": ["voorkamer op het eerste verdiep"]},
+    {"key": "pierions", "year": "1880", "doc": "119", "rooms": ["in de estaminetzaal", "achterkamer tegen de estaminet"]},
+    {"key": "kets", "year": "1835", "doc": "45", "rooms": ["Dans une chambre au premier donnant sur la rue",
+                                                         "Dans une chambre au rez de chaussée donnant sur la cour"]},
+]
+
+
+def build_archive():
+    out = []
+    cache = {}
+    for case in ARCHIVE:
+        y = case["year"]
+        if y not in cache:
+            cache[y] = load_year(y)
+        g = cache[y][cache[y].doc == case["doc"]]
+        r0 = g.iloc[0]
+        house = (g.groupby("room_id", sort=False)
+                 .agg(orig=("room_orig", "first"), kind=("room_kind", "first"), value=("room_value", "first"),
+                      n=("object_std", "size")).reset_index(drop=True))
+        rooms = []
+        for prefix in case["rooms"]:
+            rg = g[g.room_orig.astype(str).str.startswith(prefix)]
+            if rg.empty:
+                print("  ! room not found", case["key"], prefix)
+                continue
+            rr = rg.iloc[0]
+            items = []
+            for o in rg.itertuples():
+                std = o.object_std
+                cs = concepts_for(std)
+                orig_l = str(o.object_orig).lower()
+                if re.search(r"\bglace\b", orig_l) and "mirror" not in cs:
+                    cs = ["mirror"]  # 'glace de cheminée' was standardised as a screen in two inventories
+                items.append({"orig": str(o.object_orig).strip() if isinstance(o.object_orig, str) else "",
+                              "std": std, "n": clean_number(o.number),
+                              "material": norm_term(o.material) or None, "concepts": cs})
+            rooms.append({"orig": rr.room_orig, "kind": rr.room_kind,
+                          "value": None if pd.isna(rr.room_value) else float(rr.room_value), "items": items})
+        out.append({
+            "key": case["key"], "year": y, "cluster": int(r0.cluster),
+            "deceased": f"{r0.firstname} {r0.surname}", "occupation": r0.occupation if isinstance(r0.occupation, str) else None,
+            "partner": None if not isinstance(r0.surname_p, str) else f"{r0.firstname_p} {r0.surname_p}",
+            "partner_occupation": r0.occupation_p if isinstance(r0.occupation_p, str) else None,
+            "street": r0.street, "notary": r0.notary, "code": r0.code,
+            "reference": r0.reference if isinstance(r0.reference, str) else None, "date": str(r0.date)[:10],
+            "house": [{"orig": h.orig, "kind": h.kind, "value": None if pd.isna(h.value) else float(h.value)}
+                      for h in house.itertuples()],
+            "rooms": rooms,
+        })
+    (OUT / "archive_rooms.json").write_text(json.dumps(out, ensure_ascii=False, indent=1, default=lambda v: v.item() if hasattr(v, "item") else str(v)))
+    return out
+
+
+if __name__ == "__main__" and "--archive" in sys.argv:
+    for a in build_archive():
+        print(f"\n#### {a['key']} {a['year']} C{a['cluster']} {a['deceased']} | {a['street']} | {a['notary']} {a['code']}")
+        for r in a["rooms"]:
+            print(f"  [{r['orig']}] {r['value']}")
+            print("   " + "; ".join(f"{i['orig']}" + (f" <{','.join(i['concepts'])}>" if i['concepts'] else " <->") for i in r["items"]))

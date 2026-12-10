@@ -43,7 +43,7 @@ ROOM_RULES: list[tuple[str, str]] = [
     (r"(kled|kleding|kledij|linnen|lijnwaad|lijfgoed|beddengoed|huislinnen|habillement)", "linen"),
     (r"(kelder|cave)", "cellar"),
     (r"(zolder|mansarde|grenier|dak)", "attic"),
-    (r"(stal|schuur|remise|koetshuis|paard)", "stable"),
+    (r"(^stal|stal en|paardenstal|schuur|remise|koetshuis|paard)", "stable"),
     (r"(^hof|tuin|koer|plaats, open|open plaats|^allee|binnenplaats|^erf)", "yard"),
     (r"(winkel|werkhuis|atelier|magazijn|smidse|smederij|bakkerij|brouwerij|estaminet|herberg|cafe|gelag|toog|"
      r"comptoir|kantoor|apotheek|winkelwaren|koopwaar|werk,)", "work"),

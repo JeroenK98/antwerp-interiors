@@ -17,7 +17,7 @@ def concept(id, en, nl, group, patterns, a4=None, note=None):
 
 # ------------------------------------------------------------------ seating
 concept("chairs", "Chairs", "stoelen", "seating",
-        [r"^stoel$", r"^stoel, kamer$", r"^stoelen$", r"^stoel, (riet|bies|matten)"],
+        [r"^stoel$", r"^stoel, kamer$", r"^stoelen$", r"^stoel, (riet|bies|matten|klein|eiken|mahonie)"],
         {"1835": ["stoel"], "1880": ["stoel"], "1912": ["stoel"]})
 concept("armchair", "Armchairs", "fauteuils", "seating",
         [r"^fauteuil", r"^zetel", r"^stoel, arm", r"^stoel, leun"],
@@ -50,14 +50,14 @@ concept("oilcloth", "Oilcloth", "toile cirée, wasdoek", "textiles",
 
 # ------------------------------------------------------------------ storage and case furniture
 concept("commode", "Chest of drawers", "commode", "storage",
-        [r"^commode$", r"^commode, (lade|schuif)"], {"1835": ["commode"], "1880": ["commode"]})
+        [r"^commode$", r"^commode, (lade|schuif)", r"^chiffon"], {"1835": ["commode"], "1880": ["commode"]})
 concept("cupboard", "Cupboard", "kast, kleerkast", "storage",
         [r"^kast$", r"^kast, (kleer|kleding|hang|leg|linnen|hoek|eiken|eik)", r"^kleerkast", r"^garderobe", r"^armoire"],
         {"1835": ["kast", "kast, kleer-"], "1880": ["kast", "kast, kleer-"], "1912": ["kast", "kast, kleding", "kast, leg"]})
 concept("wardrobe_mirror", "Mirrored wardrobe", "spiegelkast", "storage",
         [r"^kast, spiegel", r"^spiegelkast"], {"1912": ["kast, spiegel"]})
 concept("glasscase", "Glazed cabinet", "glazen kast", "storage",
-        [r"^kast, glaz", r"^kast, glas", r"^vitrine"], {"1880": ["kast, glazen-"]})
+        [r"^kast, glaz", r"^kast, glas", r"^vitrine", r"^kast, vitrine"], {"1880": ["kast, glazen-"]})
 concept("buffet", "Buffet", "buffet", "storage",
         [r"^buffet", r"^etagere, buffet", r"^étagère, buffet", r"^dressoir"],
         {"1835": ["buffet"], "1880": ["buffet", "étagère, buffet-"], "1912": ["buffet"]})
@@ -65,7 +65,7 @@ concept("secretaire", "Secretaire or desk", "secretaire, bureau, lessenaar", "st
         [r"^secretaire", r"^secrétaire", r"^bureau", r"^lessenaar"],
         {"1835": ["secretaire", "bureau", "lessenaar"], "1880": ["secretaire", "lessenaar"], "1912": ["secretaire", "bureau"]})
 concept("shelves", "Étagère", "étagère", "storage",
-        [r"^etagere$", r"^étagère$", r"^rek$", r"^etagere, (hang|hoek)", r"^étagère, (hang|hoek)"],
+        [r"^etagere$", r"^étagère$", r"^rek$", r"^rek, muziek", r"^etagere, (hang|hoek|muziek)", r"^étagère, (hang|hoek|muziek)"],
         {"1880": ["étagère"], "1912": ["etagere"]})
 concept("chest", "Chest", "kist, koffer", "storage",
         [r"^kist$", r"^koffer$", r"^kist, (eiken|kleer)"], {"1835": ["kist", "koffer"], "1880": ["kist", "koffer"], "1912": ["koffer"]})
@@ -85,7 +85,7 @@ concept("bedcurtain", "Alcove or bed curtains", "alkoofgordijn, bedgordijn", "be
 concept("cradle", "Cradle", "wieg", "bed", [r"^wieg"], {"1880": ["wieg"]})
 concept("washstand", "Washstand", "lavabo, waskommode", "washing",
         [r"^lavabo", r"^commode, lavabo", r"^tafel, was", r"^stel, lavabo", r"^garnituur, lavabo", r"^lampet",
-         r"^kom, (was|spoel)"],
+         r"^kom, (was|spoel)", r"^toilet$"],
         {"1835": ["lavabo", "lampet"], "1880": ["lavabo", "commode, lavabo-"], "1912": ["lavabo", "commode, lavabo"]})
 concept("nightstand", "Night commode", "nachtcommode, nachttafel", "washing",
         [r"^commode, nacht", r"^tafel, nacht", r"^stoel, nacht", r"^kastje, nacht"],
@@ -93,10 +93,10 @@ concept("nightstand", "Night commode", "nachtcommode, nachttafel", "washing",
 
 # ------------------------------------------------------------------ walls
 concept("mirror", "Mirror", "spiegel", "walls",
-        [r"^spiegel$", r"^spiegel, (schouw|met|groot|hang|vergulde|trumeau|wand)", r"^spiegel met", r"^glace", r"^trumeau"],
+        [r"^spiegel$", r"^spiegel, (schouw|haard|met|groot|hang|vergulde|trumeau|wand|tussen)", r"^spiegel met", r"^glace", r"^trumeau"],
         {"1835": ["spiegel"], "1880": ["spiegel"], "1912": ["spiegel", "spiegel, met lijst"]})
 concept("prints", "Prints", "prenten, platen", "walls",
-        [r"^print", r"^plaat$", r"^platen", r"^oleografie", r"^chromo", r"^prent", r"^lijst$"],
+        [r"^print", r"^plaat$", r"^platen", r"^oleografie", r"^chromo", r"^prent", r"^lijst$", r"^schets"],
         {"1835": ["print", "plaat"], "1880": ["print", "plaat"]})
 concept("engravings", "Engravings", "gravures", "walls",
         [r"^gravure", r"^gravuur", r"^etsen", r"^ets$"], {"1880": ["gravure"], "1912": ["gravure"]})
@@ -124,10 +124,10 @@ concept("vases", "Vases", "vazen", "mantel",
         {"1835": ["vaas", "vaas, bloem-"], "1880": ["vaas", "vaas, bloem-"], "1912": ["vaas", "vaas, bloem"]})
 concept("figurines", "Figurines and statuettes", "beelden, figuren", "mantel",
         [r"^beeld$", r"^beeld, (stand|groep|buste|borst|brons)", r"^figuur", r"^standbeeld", r"^postuur", r"^groep, beeld",
-         r"^statuet", r"^buste"],
+         r"^statuet", r"^buste", r"^piedestal", r"^voet met beeld", r"^terracotta", r"^chasseur", r"^snuisterij", r"^bibelot"],
         {"1880": ["beeld", "figuur"], "1912": ["beeld", "postuur"]})
 concept("plants", "Flower pots", "bloempotten", "mantel",
-        [r"^pot, bloem", r"^bloem"], {"1835": ["pot, bloem-"], "1880": ["pot, bloem-"], "1912": ["pot, bloem"]})
+        [r"^pot, bloem", r"^bloem", r"^houder, bloem", r"^voet met bloem"], {"1835": ["pot, bloem-"], "1880": ["pot, bloem-"], "1912": ["pot, bloem"]})
 concept("birdcage", "Bird cage", "vogelkooi", "mantel",
         [r"^kooi", r"^huis, vogel", r"^vogelkooi"], {"1835": ["huis, vogel-"], "1880": ["kooi, vogel-"]})
 
@@ -155,18 +155,18 @@ concept("screen", "Fire screen", "scherm", "heating", [r"^scherm", r"^paravent"]
 
 # ------------------------------------------------------------------ lighting
 concept("candlesticks", "Candlesticks", "kandelaars", "lighting",
-        [r"^kandelaar", r"^blaker", r"^luchter$"],
+        [r"^kandelaar", r"^blaker"],
         {"1835": ["kandelaar", "blaker"], "1880": ["kandelaar"], "1912": ["kandelaar"]})
 concept("candelabra", "Candelabra", "kandelabers", "lighting",
-        [r"^kandelaber", r"^girandole"], {"1880": ["kandelaber"], "1912": ["kandelaber"]})
+        [r"^kandelaber", r"^girandole", r"^branche"], {"1880": ["kandelaber"], "1912": ["kandelaber"]})
 concept("lamp", "Oil lamp", "lamp, quinquet", "lighting",
         [r"^lamp$", r"^quinquet", r"^lamp, (carcel|moderateur|olie|tafel|staand|staan|petrol|petroleum)", r"^staander, olie"],
         {"1835": ["lamp", "quinquet"], "1880": ["lamp", "lamp, petrol-", "lamp, carcel-"], "1912": ["lamp"]})
 concept("hanginglamp", "Hanging lamp", "hanglamp, suspensie", "lighting",
         [r"^lamp, (suspension|hang)", r"^suspens", r"^lamp, suspensie"],
-        {"1880": ["lamp, suspension-", "lamp, hangende"], "1912": ["luchter"]})
+        {"1880": ["lamp, suspension-", "lamp, hangende"]})
 concept("chandelier", "Chandelier", "luster, luchter", "lighting",
-        [r"^luster", r"^kroon$", r"^luchter, (kristal|brons|koper)", r"^lustre"],
+        [r"^luster", r"^kroon$", r"^luchter$", r"^luchter, (kristal|brons|koper|kaars)", r"^kroonluchter", r"^lustre"],
         {"1835": ["luster", "kroon"], "1880": ["luster"], "1912": ["luchter"]})
 concept("gaslight", "Gas light", "gasluchter", "lighting",
         [r"^luchter, gas", r"^gas", r"^lamp, gas", r"^suspensie, gas", r"^suspension, gas", r"^bek, gas"],
@@ -175,15 +175,17 @@ concept("gaslight", "Gas light", "gasluchter", "lighting",
 # ------------------------------------------------------------------ floor and window
 concept("carpet", "Carpet", "tapijt, karpet", "textiles",
         [r"^tapijt$", r"^tapijt, (voet|vloer|kamer|groot)", r"^karpet", r"^carpet", r"^vloertapijt", r"^kleed, vloer",
-         r"^loper$"],
+         r"^loper$", r"^tapijt, (wandkleed|gordijn)"],
         {"1835": ["tapijt", "tapijt, vloer-", "carpet"], "1880": ["tapijt", "tapijt, voet-", "karpet"], "1912": ["tapijt"]})
 concept("linoleum", "Linoleum", "linoleum", "textiles", [r"^linoleum"], {"1912": ["linoleum"]})
 concept("rug", "Mat", "mat", "textiles", [r"^mat$", r"^matje", r"^voetmat"], {"1835": ["mat"], "1880": ["mat"]})
 concept("curtains", "Window curtains", "venstergordijnen, stores", "textiles",
         [r"^gordijn$", r"^gordijn, (venster|store|raam)", r"^gordijnen", r"^store", r"^rideau", r"^behangsel, venster",
-         r"^garnituur, (venster|raam)"],
+         r"^garnituur, (venster|raam)", r"^tapijt, gordijn"],
         {"1835": ["gordijn, venster-", "gordijn"], "1880": ["gordijn, -store", "gordijn, venster-", "garnituur, venster-"],
          "1912": ["garnituur, raam", "gordijn", "store"]})
+concept("portiere", "Door curtain", "portière, deurgordijn", "textiles",
+        [r"^portiere", r"^portière", r"^gordijn, deur"])
 concept("pelmet", "Pelmet and valance", "galerie, val", "textiles",
         [r"^galerie", r"^val$", r"^baguet"], {"1880": ["galerie", "val"]})
 
@@ -208,6 +210,9 @@ concept("silver", "Silver", "zilverwerk", "tableware",
 concept("piano", "Piano", "piano", "pastimes", [r"^piano", r"^klavier", r"^harmonium"], {"1835": [], "1880": ["piano"], "1912": ["piano"]})
 concept("books", "Books", "boeken", "pastimes", [r"^boek", r"^bibliothe", r"^kast, bibliothe"],
         {"1835": ["boek"], "1880": ["boek", "bibliotheek"], "1912": ["boek"]})
+concept("billiard", "Billiard table", "biljart", "pastimes", [r"^biljart", r"^billard"])
+concept("counter", "Bar counter", "toog", "work", [r"^toog"], {"1880": ["toog"], "1912": ["toog"]})
+concept("priedieu", "Prie-dieu", "bidstoel", "devotion", [r"^stoel, (kerk|bid)", r"^bidstoel", r"^prie"])
 concept("sewing", "Sewing machine", "naaimachine", "work", [r"^machine, naai", r"^naaimachine"],
         {"1880": ["machine, naai-"], "1912": ["machine, naai"]})
 concept("spinning", "Spinning wheel", "spinnewiel", "work", [r"^spinnewiel", r"^wiel, spin"], {"1835": ["spinnewiel"]})

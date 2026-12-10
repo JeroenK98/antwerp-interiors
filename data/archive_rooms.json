@@ -1,0 +1,2884 @@
+[
+ {
+  "key": "bluckers",
+  "year": "1912",
+  "cluster": 2,
+  "deceased": "Gérard Bluckers",
+  "occupation": "professeur?",
+  "partner": "Emma Goovaerts",
+  "partner_occupation": "zonder beroep",
+  "street": "Zurenborgstraat",
+  "notary": "mile Cornelis van der Avoort",
+  "code": 1,
+  "reference": "R02 - 15545",
+  "date": "1912-09-30",
+  "house": [
+   {
+    "orig": "dans la chambre de devant",
+    "kind": "front",
+    "value": 219.0
+   },
+   {
+    "orig": "chambre a cote",
+    "kind": "room",
+    "value": 403.0
+   },
+   {
+    "orig": "verandah",
+    "kind": "room",
+    "value": 33.0
+   },
+   {
+    "orig": "cuisine",
+    "kind": "kitchen",
+    "value": 43.0
+   },
+   {
+    "orig": "cabinet cuisine",
+    "kind": "kitchen",
+    "value": 35.0
+   },
+   {
+    "orig": "chambre a coucher",
+    "kind": "bedroom",
+    "value": 330.0
+   },
+   {
+    "orig": "chambre",
+    "kind": "room",
+    "value": 82.0
+   },
+   {
+    "orig": "mansarde",
+    "kind": "attic",
+    "value": 10.0
+   },
+   {
+    "orig": "corridor",
+    "kind": "passage",
+    "value": 25.0
+   },
+   {
+    "orig": "bijoux",
+    "kind": "valuables",
+    "value": 5.0
+   },
+   {
+    "orig": "la cave",
+    "kind": "cellar",
+    "value": 5.0
+   }
+  ],
+  "rooms": [
+   {
+    "orig": "dans la chambre de devant",
+    "kind": "front",
+    "value": 219.0,
+    "items": [
+     {
+      "orig": "un sofa",
+      "std": "sofa",
+      "n": 1.0,
+      "material": null,
+      "concepts": [
+       "sofa"
+      ]
+     },
+     {
+      "orig": "deux fauteuils",
+      "std": "fauteuil",
+      "n": 2.0,
+      "material": null,
+      "concepts": [
+       "armchair"
+      ]
+     },
+     {
+      "orig": "quatre chaises",
+      "std": "stoel",
+      "n": 4.0,
+      "material": null,
+      "concepts": [
+       "chairs"
+      ]
+     },
+     {
+      "orig": "carpette",
+      "std": "carpet",
+      "n": 1.0,
+      "material": null,
+      "concepts": [
+       "carpet"
+      ]
+     },
+     {
+      "orig": "suspension",
+      "std": "suspensie",
+      "n": 1.0,
+      "material": null,
+      "concepts": [
+       "hanginglamp"
+      ]
+     },
+     {
+      "orig": "deux garnitures de fenetres",
+      "std": "garnituur, venster",
+      "n": 2.0,
+      "material": null,
+      "concepts": [
+       "curtains"
+      ]
+     },
+     {
+      "orig": "piedestal",
+      "std": "piedestal",
+      "n": 1.0,
+      "material": null,
+      "concepts": [
+       "figurines"
+      ]
+     },
+     {
+      "orig": "portiere",
+      "std": "deur",
+      "n": 1.0,
+      "material": null,
+      "concepts": []
+     },
+     {
+      "orig": "glace",
+      "std": "spiegel",
+      "n": 1.0,
+      "material": null,
+      "concepts": [
+       "mirror"
+      ]
+     },
+     {
+      "orig": "deux vases",
+      "std": "vaas",
+      "n": 2.0,
+      "material": null,
+      "concepts": [
+       "vases"
+      ]
+     },
+     {
+      "orig": "statuettes",
+      "std": "beeld, stand",
+      "n": 2.0,
+      "material": null,
+      "concepts": [
+       "figurines"
+      ]
+     },
+     {
+      "orig": "cinq tableaux",
+      "std": "schilderij",
+      "n": 5.0,
+      "material": null,
+      "concepts": [
+       "paintings"
+      ]
+     },
+     {
+      "orig": "foyer",
+      "std": "foyer",
+      "n": 1.0,
+      "material": null,
+      "concepts": [
+       "openfire"
+      ]
+     }
+    ]
+   },
+   {
+    "orig": "chambre a cote",
+    "kind": "room",
+    "value": 403.0,
+    "items": [
+     {
+      "orig": "deux buffets en chene",
+      "std": "buffet",
+      "n": 2.0,
+      "material": "hout, eiken",
+      "concepts": [
+       "buffet"
+      ]
+     },
+     {
+      "orig": "glace avec cadre en chene",
+      "std": "spiegel, met lijst",
+      "n": 1.0,
+      "material": "hout, eiken",
+      "concepts": [
+       "mirror"
+      ]
+     },
+     {
+      "orig": "table en chene",
+      "std": "tafel",
+      "n": 1.0,
+      "material": "hout, eiken",
+      "concepts": [
+       "table"
+      ]
+     },
+     {
+      "orig": "toile ciree",
+      "std": "toile ciree",
+      "n": null,
+      "material": null,
+      "concepts": [
+       "oilcloth"
+      ]
+     },
+     {
+      "orig": "suspension a gaz",
+      "std": "suspensie, gas",
+      "n": 1.0,
+      "material": null,
+      "concepts": [
+       "hanginglamp",
+       "gaslight"
+      ]
+     },
+     {
+      "orig": "portiere",
+      "std": "portiere",
+      "n": 1.0,
+      "material": null,
+      "concepts": [
+       "portiere"
+      ]
+     },
+     {
+      "orig": "feu",
+      "std": "vuur",
+      "n": 1.0,
+      "material": null,
+      "concepts": [
+       "stove"
+      ]
+     },
+     {
+      "orig": "garniture de cheminee",
+      "std": "garnituur, haard",
+      "n": null,
+      "material": null,
+      "concepts": [
+       "garniture"
+      ]
+     },
+     {
+      "orig": "service a cafe",
+      "std": "servies, koffie",
+      "n": null,
+      "material": null,
+      "concepts": [
+       "coffee"
+      ]
+     },
+     {
+      "orig": "verres a vin",
+      "std": "glas, wijn",
+      "n": null,
+      "material": "glas",
+      "concepts": [
+       "glassware"
+      ]
+     },
+     {
+      "orig": "verres liqueurs",
+      "std": "glas, likeur",
+      "n": null,
+      "material": "glas",
+      "concepts": [
+       "glassware"
+      ]
+     },
+     {
+      "orig": "une coupe",
+      "std": "coupe",
+      "n": 1.0,
+      "material": null,
+      "concepts": [
+       "vases"
+      ]
+     },
+     {
+      "orig": "un service",
+      "std": "sevies",
+      "n": null,
+      "material": null,
+      "concepts": []
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "key": "lenesse",
+  "year": "1912",
+  "cluster": 3,
+  "deceased": "Elisa Lenesse",
+  "occupation": null,
+  "partner": "Jan Baptiste Reaymaeckers",
+  "partner_occupation": "stouwer bij Red Star Line",
+  "street": "Molenaarsstraat",
+  "notary": "Ludovicus Franciscus Gerardus (Louis) Lauwers",
+  "code": 5,
+  "reference": "R02 - 19287",
+  "date": "1912-07-11",
+  "house": [
+   {
+    "orig": "In de voorkamer beneden",
+    "kind": "front",
+    "value": 1433.5
+   },
+   {
+    "orig": "in de achterkamer",
+    "kind": "room",
+    "value": 681.0
+   },
+   {
+    "orig": "in de keuken",
+    "kind": "kitchen",
+    "value": 208.5
+   },
+   {
+    "orig": "in den kelder",
+    "kind": "cellar",
+    "value": 41.0
+   },
+   {
+    "orig": "1ste verdiep voorkamer",
+    "kind": "front",
+    "value": 368.5
+   },
+   {
+    "orig": "tweede voorkamer",
+    "kind": "front",
+    "value": 706.0
+   },
+   {
+    "orig": "mansarde",
+    "kind": "attic",
+    "value": 48.5
+   },
+   {
+    "orig": "zolder",
+    "kind": "attic",
+    "value": 20.5
+   },
+   {
+    "orig": "linnen",
+    "kind": "linen",
+    "value": 152.7
+   }
+  ],
+  "rooms": [
+   {
+    "orig": "In de voorkamer beneden",
+    "kind": "front",
+    "value": 1433.5,
+    "items": [
+     {
+      "orig": "drie venstergarinturen bestaande uit store gordijnen en galeries",
+      "std": "garnituur, raam",
+      "n": 3.0,
+      "material": null,
+      "concepts": [
+       "curtains"
+      ]
+     },
+     {
+      "orig": "canapé twee zetels en twee stoelen in gebeeldhouwden notelaar en groene zijde",
+      "std": "canapé",
+      "n": 1.0,
+      "material": null,
+      "concepts": [
+       "sofa"
+      ]
+     },
+     {
+      "orig": "canapé twee zetels en twee stoelen in gebeeldhouwden notelaar en groene zijde",
+      "std": "zetel",
+      "n": 2.0,
+      "material": null,
+      "concepts": [
+       "armchair"
+      ]
+     },
+     {
+      "orig": "canapé twee zetels en twee stoelen in gebeeldhouwden notelaar en groene zijde",
+      "std": "stoel",
+      "n": 1.0,
+      "material": "notelaar, zijde",
+      "concepts": [
+       "chairs"
+      ]
+     },
+     {
+      "orig": "voet met beeld in gebranden zink \" lecours\"",
+      "std": "voet met beeld",
+      "n": 1.0,
+      "material": "zink",
+      "concepts": [
+       "figurines"
+      ]
+     },
+     {
+      "orig": "voet met beeld in gebranden zink \"L'Angelus'",
+      "std": "voet met beeld",
+      "n": 1.0,
+      "material": "zink",
+      "concepts": [
+       "figurines"
+      ]
+     },
+     {
+      "orig": "voet in geschilderd steen met bloemkorf in porcelein",
+      "std": "voet met bloemkorf",
+      "n": 1.0,
+      "material": "steen, porselein",
+      "concepts": [
+       "plants"
+      ]
+     },
+     {
+      "orig": "drie chineesche vazen",
+      "std": "vaas, chinees",
+      "n": 3.0,
+      "material": null,
+      "concepts": [
+       "vases"
+      ]
+     },
+     {
+      "orig": "spiegel in geslepen glas met vergulden lijst",
+      "std": "spiegel met lijst",
+      "n": 1.0,
+      "material": "glas, verguld",
+      "concepts": [
+       "mirror"
+      ]
+     },
+     {
+      "orig": "pendule en twee kandelabers in gebranden zink en groene onyx",
+      "std": "pendule",
+      "n": 1.0,
+      "material": null,
+      "concepts": [
+       "pendule"
+      ]
+     },
+     {
+      "orig": "pendule en twee kandelapers in begranden zink en groene onyx",
+      "std": "kandelaar, arm",
+      "n": 2.0,
+      "material": "zink, onyx",
+      "concepts": [
+       "candlesticks"
+      ]
+     },
+     {
+      "orig": "twee beeldje in gebranden zink",
+      "std": "beeld",
+      "n": 2.0,
+      "material": "zink",
+      "concepts": [
+       "figurines"
+      ]
+     },
+     {
+      "orig": "twee gebeeldhouwde notelaare vitrinen",
+      "std": "kast, vitrine",
+      "n": 2.0,
+      "material": "hout, notelaar",
+      "concepts": [
+       "glasscase"
+      ]
+     },
+     {
+      "orig": "notelaare gebeeldhouwde salontafel",
+      "std": "tafel, salon",
+      "n": 1.0,
+      "material": "hout, notelaar",
+      "concepts": [
+       "salontable"
+      ]
+     },
+     {
+      "orig": "eiken voet",
+      "std": "voet",
+      "n": 1.0,
+      "material": "hout, eik",
+      "concepts": []
+     },
+     {
+      "orig": "marmeren borstbeeld \"Fata\" geteekend Viraré",
+      "std": "beeld, borst",
+      "n": 1.0,
+      "material": "steen, marmer",
+      "concepts": [
+       "figurines"
+      ]
+     },
+     {
+      "orig": "voet met plaastern borstbeeld",
+      "std": "voet",
+      "n": 1.0,
+      "material": null,
+      "concepts": []
+     },
+     {
+      "orig": "voet met plaastern borstbeeld",
+      "std": "beeld, borst",
+      "n": 1.0,
+      "material": "plaaster",
+      "concepts": [
+       "figurines"
+      ]
+     },
+     {
+      "orig": "bloemvaas in kristaal en gesmeed ijzer",
+      "std": "vaas, bloem",
+      "n": 1.0,
+      "material": "kristal, ijzer",
+      "concepts": [
+       "vases"
+      ]
+     },
+     {
+      "orig": "luster in verguld koper",
+      "std": "luchter",
+      "n": 1.0,
+      "material": "koper, verguld",
+      "concepts": [
+       "chandelier"
+      ]
+     },
+     {
+      "orig": "deurgordijn",
+      "std": "gordijn, deur",
+      "n": 1.0,
+      "material": null,
+      "concepts": [
+       "portiere"
+      ]
+     },
+     {
+      "orig": "fantaisie doos",
+      "std": "doos, fantasie",
+      "n": 1.0,
+      "material": null,
+      "concepts": []
+     },
+     {
+      "orig": "zes eierkokers in nickel, suickerpot, mostaard pot",
+      "std": "koker, eier",
+      "n": 6.0,
+      "material": "nikkel",
+      "concepts": []
+     },
+     {
+      "orig": "zes eierkokers in nickel, suickerpot, mostaard pot",
+      "std": "pot, suiker",
+      "n": 1.0,
+      "material": null,
+      "concepts": [
+       "coffee"
+      ]
+     },
+     {
+      "orig": "zes eierkokers in nickel, suickerpot, mostaard pot",
+      "std": "pot, mosterd",
+      "n": 1.0,
+      "material": null,
+      "concepts": []
+     },
+     {
+      "orig": "Zes koffielepels",
+      "std": "lepel, koffie",
+      "n": 6.0,
+      "material": null,
+      "concepts": [
+       "silver"
+      ]
+     },
+     {
+      "orig": "twee verzilverde heiligenbeelden",
+      "std": "beeld, heilige",
+      "n": 2.0,
+      "material": "verzilverd",
+      "concepts": [
+       "madonna"
+      ]
+     },
+     {
+      "orig": "schouwstuk",
+      "std": "schouwstuk",
+      "n": 1.0,
+      "material": null,
+      "concepts": [
+       "openfire"
+      ]
+     },
+     {
+      "orig": "punch servies",
+      "std": "servies, punch",
+      "n": 1.0,
+      "material": null,
+      "concepts": []
+     },
+     {
+      "orig": "inktpot",
+      "std": "pot, inkt",
+      "n": 1.0,
+      "material": null,
+      "concepts": []
+     },
+     {
+      "orig": "koffie, thee, melk en suikerpot in vernikkeld tin",
+      "std": "pot, koffie",
+      "n": 1.0,
+      "material": "tin, vernikkeld",
+      "concepts": [
+       "coffee"
+      ]
+     },
+     {
+      "orig": "koffie, thee, melk en suikerpot in vernikkeld tin",
+      "std": "pot, thee",
+      "n": 1.0,
+      "material": "tin, vernikkeld",
+      "concepts": [
+       "coffee"
+      ]
+     },
+     {
+      "orig": "koffie, thee, melk en suikerpot in vernikkeld tin",
+      "std": "pot, melk",
+      "n": 1.0,
+      "material": "tin, vernikkeld",
+      "concepts": [
+       "coffee"
+      ]
+     },
+     {
+      "orig": "koffie, thee, melk en suikerpot in vernikkeld tin",
+      "std": "pot, suiker",
+      "n": 1.0,
+      "material": "tin, vernikkeld",
+      "concepts": [
+       "coffee"
+      ]
+     },
+     {
+      "orig": "bord met koffie, thee en suikerpot",
+      "std": "bord",
+      "n": 1.0,
+      "material": null,
+      "concepts": [
+       "plates"
+      ]
+     },
+     {
+      "orig": "bord met koffie, thee en suikerpot",
+      "std": "pot, koffie",
+      "n": 1.0,
+      "material": null,
+      "concepts": [
+       "coffee"
+      ]
+     },
+     {
+      "orig": "bord met koffie, thee en suikerpot",
+      "std": "pot, thee",
+      "n": 1.0,
+      "material": null,
+      "concepts": [
+       "coffee"
+      ]
+     },
+     {
+      "orig": "bord met koffie, thee en suikerpot",
+      "std": "pot, suiker",
+      "n": 1.0,
+      "material": null,
+      "concepts": [
+       "coffee"
+      ]
+     },
+     {
+      "orig": "heilig beeld",
+      "std": "beeld, heilige",
+      "n": 1.0,
+      "material": null,
+      "concepts": [
+       "madonna"
+      ]
+     },
+     {
+      "orig": "twaalf dessertmessen en fruitkorf",
+      "std": "mes, dessert",
+      "n": 12.0,
+      "material": null,
+      "concepts": []
+     },
+     {
+      "orig": "twaalf dessertmessen en fruitkorf",
+      "std": "korf, fruit",
+      "n": 1.0,
+      "material": null,
+      "concepts": []
+     },
+     {
+      "orig": "karpet en kussen",
+      "std": "tapijt",
+      "n": 1.0,
+      "material": null,
+      "concepts": [
+       "carpet"
+      ]
+     },
+     {
+      "orig": "kapet en kussen",
+      "std": "kussen",
+      "n": 1.0,
+      "material": null,
+      "concepts": []
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "key": "veders",
+  "year": "1912",
+  "cluster": 3,
+  "deceased": "Marie Reine Louise Antoinette Veders",
+  "occupation": "zonder beroep",
+  "partner": "Adolphe Campus",
+  "partner_occupation": null,
+  "street": "Mechelsesteenweg",
+  "notary": "Ludovicus Franciscus Gerardus (Louis) Lauwers",
+  "code": 3,
+  "reference": "R02 - 19287",
+  "date": "1912-05-30",
+  "house": [
+   {
+    "orig": "res de chaussée salon",
+    "kind": "salon",
+    "value": 746.15
+   },
+   {
+    "orig": "salle à manger",
+    "kind": "dining",
+    "value": 622.5
+   },
+   {
+    "orig": "argenterie",
+    "kind": "valuables",
+    "value": 527.6
+   },
+   {
+    "orig": "cuisine",
+    "kind": "kitchen",
+    "value": 161.0
+   },
+   {
+    "orig": "corridor",
+    "kind": "passage",
+    "value": 14.0
+   },
+   {
+    "orig": "couloir d'escalier jusqu'au deuxième",
+    "kind": "passage",
+    "value": 24.8
+   },
+   {
+    "orig": "chambre à coucher devant",
+    "kind": "bedroom",
+    "value": 719.0
+   },
+   {
+    "orig": "petite chambre à coté",
+    "kind": "room",
+    "value": 77.0
+   },
+   {
+    "orig": "chambre à coucher derriére",
+    "kind": "bedroom",
+    "value": 553.5
+   },
+   {
+    "orig": "sur le palier",
+    "kind": "passage",
+    "value": 165.0
+   },
+   {
+    "orig": "chambre de derrière deuxième étage",
+    "kind": "room",
+    "value": 202.75
+   },
+   {
+    "orig": "chambre de devant",
+    "kind": "front",
+    "value": 46.0
+   },
+   {
+    "orig": "palier",
+    "kind": "passage",
+    "value": 34.0
+   },
+   {
+    "orig": "grenier",
+    "kind": "attic",
+    "value": 5.0
+   },
+   {
+    "orig": "mansarde",
+    "kind": "passage",
+    "value": 271.0
+   }
+  ],
+  "rooms": [
+   {
+    "orig": "res de chaussée salon",
+    "kind": "salon",
+    "value": 746.15,
+    "items": [
+     {
+      "orig": "glace de cheminée cadre doré",
+      "std": "scherm, haard",
+      "n": 1.0,
+      "material": ".goud",
+      "concepts": [
+       "mirror"
+      ]
+     },
+     {
+      "orig": "Pendule et deux candeliers mabre et bronze",
+      "std": "pendule",
+      "n": 1.0,
+      "material": null,
+      "concepts": [
+       "pendule"
+      ]
+     },
+     {
+      "orig": "Pendule et deux candeliers mabre et bronze",
+      "std": "kandelaar",
+      "n": 2.0,
+      "material": "marmer, brons",
+      "concepts": [
+       "candlesticks"
+      ]
+     },
+     {
+      "orig": "deux vases en cristal",
+      "std": "vaas",
+      "n": 2.0,
+      "material": ".kristal",
+      "concepts": [
+       "vases"
+      ]
+     },
+     {
+      "orig": "Qoêle avec accesoires",
+      "std": "pan, koek",
+      "n": 1.0,
+      "material": null,
+      "concepts": []
+     },
+     {
+      "orig": "qoêle avec accesoires",
+      "std": "toebehoren",
+      "n": null,
+      "material": null,
+      "concepts": []
+     },
+     {
+      "orig": "une paire de fumeur vide poche et cinq vase filets ou fleurs",
+      "std": "tafel, slaapkamer",
+      "n": 2.0,
+      "material": null,
+      "concepts": []
+     },
+     {
+      "orig": "une paire de fumeur vide poche et cinq vase filets ou fleurs",
+      "std": "vaas met bloemen",
+      "n": 5.0,
+      "material": null,
+      "concepts": [
+       "vases"
+      ]
+     },
+     {
+      "orig": "deux fauteuils arafou étoffe fleurs",
+      "std": "fauteuil",
+      "n": 2.0,
+      "material": ".textiel",
+      "concepts": [
+       "armchair"
+      ]
+     },
+     {
+      "orig": "canapé et deux fauteuils toile vert d'eau en linnen",
+      "std": "fauteuil",
+      "n": 1.0,
+      "material": ".linnen",
+      "concepts": [
+       "armchair"
+      ]
+     },
+     {
+      "orig": "canapé et deux fauteuils toile vert d'eau en linnen",
+      "std": "canapé",
+      "n": 2.0,
+      "material": ".linnen",
+      "concepts": [
+       "sofa"
+      ]
+     },
+     {
+      "orig": "lustre à bougies avec pendeloques",
+      "std": "kroonluchter, kaars",
+      "n": 1.0,
+      "material": null,
+      "concepts": [
+       "chandelier"
+      ]
+     },
+     {
+      "orig": "Glace entre fenetro evec petite evurole ouverture marbre",
+      "std": "?",
+      "n": NaN,
+      "material": null,
+      "concepts": [
+       "mirror"
+      ]
+     },
+     {
+      "orig": "petit vase en cuivre et deux petite vazes en biscuit",
+      "std": "vaas",
+      "n": 1.0,
+      "material": ".koper",
+      "concepts": [
+       "vases"
+      ]
+     },
+     {
+      "orig": "petit vase en cuivre et deux petite vazes en biscuit",
+      "std": "vaas, ?",
+      "n": 2.0,
+      "material": null,
+      "concepts": [
+       "vases"
+      ]
+     },
+     {
+      "orig": "pot à fleurs en bois",
+      "std": "pot, bloem",
+      "n": 1.0,
+      "material": ".hout",
+      "concepts": [
+       "plants"
+      ]
+     },
+     {
+      "orig": "deux tableaux par stobbaerts",
+      "std": "schilderij",
+      "n": 2.0,
+      "material": null,
+      "concepts": [
+       "paintings"
+      ]
+     },
+     {
+      "orig": "deux garnitures de fenetres loue verte et rideaux blancs linées",
+      "std": "garnituur, raam",
+      "n": 2.0,
+      "material": null,
+      "concepts": [
+       "curtains"
+      ]
+     },
+     {
+      "orig": "deux garnitures de fenetres loue verte et rideaux blancs linées",
+      "std": "gordijn",
+      "n": null,
+      "material": null,
+      "concepts": [
+       "curtains"
+      ]
+     },
+     {
+      "orig": "petite table avec pot à fleurs et petite statuette",
+      "std": "tafel",
+      "n": 1.0,
+      "material": null,
+      "concepts": [
+       "table"
+      ]
+     },
+     {
+      "orig": "petite table avec pot à fleurs et petite statuette",
+      "std": "pot, bloem",
+      "n": 1.0,
+      "material": null,
+      "concepts": [
+       "plants"
+      ]
+     },
+     {
+      "orig": "petite table avec pot à fleurs et petite statuette",
+      "std": "beeld, stand",
+      "n": 1.0,
+      "material": null,
+      "concepts": [
+       "figurines"
+      ]
+     }
+    ]
+   },
+   {
+    "orig": "salle à manger",
+    "kind": "dining",
+    "value": 622.5,
+    "items": [
+     {
+      "orig": "glace de cheminée",
+      "std": "scherm, vuur",
+      "n": 1.0,
+      "material": null,
+      "concepts": [
+       "mirror"
+      ]
+     },
+     {
+      "orig": "pedule et deux lampes carcel",
+      "std": "pendule",
+      "n": 1.0,
+      "material": null,
+      "concepts": [
+       "pendule"
+      ]
+     },
+     {
+      "orig": "pedule et deux lampes carcel",
+      "std": "lamp, carcel",
+      "n": 2.0,
+      "material": null,
+      "concepts": [
+       "lamp"
+      ]
+     },
+     {
+      "orig": "feu en fer noire avec deux bacs et accessoires",
+      "std": "vuur",
+      "n": 1.0,
+      "material": ".ijzer",
+      "concepts": [
+       "stove"
+      ]
+     },
+     {
+      "orig": "feu en fer noire avec deux bacs et accessoires",
+      "std": "bak",
+      "n": 2.0,
+      "material": null,
+      "concepts": []
+     },
+     {
+      "orig": "feu en fer noire avec deux bacs et accessoires",
+      "std": "toebehoren",
+      "n": null,
+      "material": null,
+      "concepts": []
+     },
+     {
+      "orig": "table ronde en a eafou avec toile cirée et tapis",
+      "std": "tafel",
+      "n": 1.0,
+      "material": null,
+      "concepts": [
+       "table"
+      ]
+     },
+     {
+      "orig": "table ronde en a eafou avec toile cirée et tapis",
+      "std": "toile ciree",
+      "n": 1.0,
+      "material": null,
+      "concepts": [
+       "oilcloth"
+      ]
+     },
+     {
+      "orig": "table ronde en a eafou avec toile cirée et tapis",
+      "std": "tapijt",
+      "n": 1.0,
+      "material": null,
+      "concepts": [
+       "carpet"
+      ]
+     },
+     {
+      "orig": "retagère en acajou et six chaires en acajou",
+      "std": "plank?",
+      "n": 1.0,
+      "material": "hout, mahonie",
+      "concepts": []
+     },
+     {
+      "orig": "retagère en acajou et six chaires en acajou",
+      "std": "stoel",
+      "n": 6.0,
+      "material": "hout, mahonie",
+      "concepts": [
+       "chairs"
+      ]
+     },
+     {
+      "orig": "lustre à bougies avec pendeloques",
+      "std": "luchter, kaars",
+      "n": 1.0,
+      "material": null,
+      "concepts": [
+       "chandelier"
+      ]
+     },
+     {
+      "orig": "lampe à petrole vert clair et lampe à petrole vert clair et fleurs petite table guéridon et portrait du pape",
+      "std": "lamp, petrolium",
+      "n": 1.0,
+      "material": null,
+      "concepts": [
+       "lamp"
+      ]
+     },
+     {
+      "orig": "lampe à petrole vert clair et fleurs petite table guéridon et portrait du pape",
+      "std": "bloem",
+      "n": null,
+      "material": null,
+      "concepts": [
+       "plants"
+      ]
+     },
+     {
+      "orig": "lampe à petrole vert clair et fleurs petite table guéridon et portrait du pape",
+      "std": "tafel, voetstuk",
+      "n": 1.0,
+      "material": null,
+      "concepts": []
+     },
+     {
+      "orig": "lampe à petrole vert clair et fleurs petite table guéridon et portrait du pape",
+      "std": "portret",
+      "n": 1.0,
+      "material": null,
+      "concepts": [
+       "paintings"
+      ]
+     },
+     {
+      "orig": "deux chrouves encadrés",
+      "std": "?",
+      "n": 2.0,
+      "material": null,
+      "concepts": []
+     },
+     {
+      "orig": "deux corbeilles à fruit en metal blanc",
+      "std": "mand, fruit",
+      "n": 2.0,
+      "material": "metaal",
+      "concepts": []
+     },
+     {
+      "orig": "vingt deux bibelots différents",
+      "std": "snuisterij",
+      "n": 22.0,
+      "material": null,
+      "concepts": [
+       "figurines"
+      ]
+     },
+     {
+      "orig": "service à liqueurs",
+      "std": "servies, drank",
+      "n": 1.0,
+      "material": null,
+      "concepts": []
+     },
+     {
+      "orig": "service complet de café ragures",
+      "std": "servies, koffie",
+      "n": 1.0,
+      "material": null,
+      "concepts": [
+       "coffee"
+      ]
+     },
+     {
+      "orig": "partie d'assiettes et verres",
+      "std": "bord",
+      "n": null,
+      "material": null,
+      "concepts": [
+       "plates"
+      ]
+     },
+     {
+      "orig": "partie d'assiettes et verres",
+      "std": "glas",
+      "n": null,
+      "material": "glas",
+      "concepts": [
+       "glassware"
+      ]
+     },
+     {
+      "orig": "gravure des beaux arts cadre doré",
+      "std": "gravure met kader",
+      "n": 1.0,
+      "material": ".verguld",
+      "concepts": [
+       "engravings"
+      ]
+     },
+     {
+      "orig": "garniuture de fenetre",
+      "std": "garnituur, raam",
+      "n": 1.0,
+      "material": null,
+      "concepts": [
+       "curtains"
+      ]
+     },
+     {
+      "orig": "petite table en noyer",
+      "std": "tafel",
+      "n": 1.0,
+      "material": "hout, noten",
+      "concepts": [
+       "table"
+      ]
+     },
+     {
+      "orig": "service à café en parcelaine bleu et bordor",
+      "std": "servies, koffie",
+      "n": 1.0,
+      "material": "porselein",
+      "concepts": [
+       "coffee"
+      ]
+     },
+     {
+      "orig": "plateau en zinc noir",
+      "std": "plateau",
+      "n": 1.0,
+      "material": "zink",
+      "concepts": [
+       "coffee"
+      ]
+     },
+     {
+      "orig": "deux fauteuils canellis",
+      "std": "fauteuil",
+      "n": 2.0,
+      "material": null,
+      "concepts": [
+       "armchair"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "key": "willaert",
+  "year": "1912",
+  "cluster": 3,
+  "deceased": "Constant Francois Pierre Willaert",
+  "occupation": "négociant",
+  "partner": "Marie Augustin Madeleine Francoise Bauduin",
+  "partner_occupation": "zonder beroep",
+  "street": "Prinsstraat",
+  "notary": "Raymond de Gottal",
+  "code": 12,
+  "reference": "R02 - 15097",
+  "date": "1912-03-28",
+  "house": [
+   {
+    "orig": "salle a manger, style flamand",
+    "kind": "dining",
+    "value": 5980.0
+   },
+   {
+    "orig": "argenterie et porcelainen",
+    "kind": "valuables",
+    "value": 2460.0
+   },
+   {
+    "orig": "salon du rez de chaussée",
+    "kind": "salon",
+    "value": 4200.0
+   },
+   {
+    "orig": "au premier etage: salle a manger",
+    "kind": "dining",
+    "value": 565.0
+   },
+   {
+    "orig": "petit salon",
+    "kind": "salon",
+    "value": 420.0
+   },
+   {
+    "orig": "cuisiniere",
+    "kind": "kitchen",
+    "value": 245.0
+   }
+  ],
+  "rooms": [
+   {
+    "orig": "salle a manger, style flamand",
+    "kind": "dining",
+    "value": 5980.0,
+    "items": [
+     {
+      "orig": "une table",
+      "std": "tafel",
+      "n": 1.0,
+      "material": null,
+      "concepts": [
+       "table"
+      ]
+     },
+     {
+      "orig": "deux buffets",
+      "std": "buffet",
+      "n": 2.0,
+      "material": null,
+      "concepts": [
+       "buffet"
+      ]
+     },
+     {
+      "orig": "une petite table",
+      "std": "tafel, klein",
+      "n": 1.0,
+      "material": null,
+      "concepts": [
+       "table"
+      ]
+     },
+     {
+      "orig": "douze chaises",
+      "std": "stoel",
+      "n": 12.0,
+      "material": null,
+      "concepts": [
+       "chairs"
+      ]
+     },
+     {
+      "orig": "un canapé",
+      "std": "canapé",
+      "n": 1.0,
+      "material": null,
+      "concepts": [
+       "sofa"
+      ]
+     },
+     {
+      "orig": "fauteuil",
+      "std": "fauteuil",
+      "n": 1.0,
+      "material": null,
+      "concepts": [
+       "armchair"
+      ]
+     },
+     {
+      "orig": "une garniture de cheminée",
+      "std": "garnituur, schouw",
+      "n": 1.0,
+      "material": null,
+      "concepts": [
+       "garniture"
+      ]
+     },
+     {
+      "orig": "une glace de cheminée",
+      "std": "spiegel, schouw",
+      "n": 1.0,
+      "material": null,
+      "concepts": [
+       "mirror"
+      ]
+     },
+     {
+      "orig": "une lustre a gaz",
+      "std": "luchter, gas",
+      "n": 1.0,
+      "material": null,
+      "concepts": [
+       "gaslight"
+      ]
+     },
+     {
+      "orig": "deux branches en cuivre",
+      "std": "branche",
+      "n": 1.0,
+      "material": "koper",
+      "concepts": [
+       "candelabra"
+      ]
+     },
+     {
+      "orig": "een foyer",
+      "std": "foyer",
+      "n": 1.0,
+      "material": null,
+      "concepts": [
+       "openfire"
+      ]
+     },
+     {
+      "orig": "buffet",
+      "std": "buffet",
+      "n": 1.0,
+      "material": null,
+      "concepts": [
+       "buffet"
+      ]
+     },
+     {
+      "orig": "une statue en marbre 'Hercule'",
+      "std": "standbeeld, marmer, 'hercule'",
+      "n": 1.0,
+      "material": "marmer",
+      "concepts": [
+       "figurines"
+      ]
+     },
+     {
+      "orig": "un buste en bronze de Leopold I",
+      "std": "buste, leopold i",
+      "n": 1.0,
+      "material": "brons",
+      "concepts": [
+       "figurines"
+      ]
+     },
+     {
+      "orig": "un chasseur en bronze",
+      "std": "chasseur",
+      "n": 1.0,
+      "material": "brons",
+      "concepts": [
+       "figurines"
+      ]
+     },
+     {
+      "orig": "deux porte-fleurs",
+      "std": "houder, bloem",
+      "n": 2.0,
+      "material": null,
+      "concepts": [
+       "plants"
+      ]
+     },
+     {
+      "orig": "tapis et tentures",
+      "std": "tapijt, wandkleed",
+      "n": null,
+      "material": null,
+      "concepts": [
+       "carpet"
+      ]
+     },
+     {
+      "orig": "un tableu-portrait par Sibert",
+      "std": "portret",
+      "n": 1.0,
+      "material": null,
+      "concepts": [
+       "paintings"
+      ]
+     },
+     {
+      "orig": "un tableau-portrait de wesbrouck",
+      "std": "portret",
+      "n": 1.0,
+      "material": null,
+      "concepts": [
+       "paintings"
+      ]
+     },
+     {
+      "orig": "tableau 'petits chats'",
+      "std": "schilderij",
+      "n": 1.0,
+      "material": null,
+      "concepts": [
+       "paintings"
+      ]
+     },
+     {
+      "orig": "tableau 'nature morte' par van de Roye",
+      "std": "schilderij",
+      "n": 1.0,
+      "material": null,
+      "concepts": [
+       "paintings"
+      ]
+     },
+     {
+      "orig": "tableau 'fleurs'par van Rijswijck",
+      "std": "schilderij",
+      "n": 1.0,
+      "material": null,
+      "concepts": [
+       "paintings"
+      ]
+     },
+     {
+      "orig": "tableau 'petits paysages'",
+      "std": "schilderij",
+      "n": 1.0,
+      "material": null,
+      "concepts": [
+       "paintings"
+      ]
+     },
+     {
+      "orig": "tableau 'st therese' (van Dijck?)",
+      "std": "schilderij",
+      "n": 1.0,
+      "material": null,
+      "concepts": [
+       "paintings"
+      ]
+     },
+     {
+      "orig": "tableau 'paysages' par Delderenne",
+      "std": "schilderij",
+      "n": 1.0,
+      "material": null,
+      "concepts": [
+       "paintings"
+      ]
+     },
+     {
+      "orig": "tableau 'pteit paysage' par le meme",
+      "std": "schilderij",
+      "n": 1.0,
+      "material": null,
+      "concepts": [
+       "paintings"
+      ]
+     },
+     {
+      "orig": "tableau 'étang' par de Keijser",
+      "std": "schilderij",
+      "n": 1.0,
+      "material": null,
+      "concepts": [
+       "paintings"
+      ]
+     },
+     {
+      "orig": "petit tableau par Dijckmans",
+      "std": "schilderij",
+      "n": 1.0,
+      "material": null,
+      "concepts": [
+       "paintings"
+      ]
+     },
+     {
+      "orig": "tableau 'moutons' par van Leemputten",
+      "std": "schilderij, van leemputten",
+      "n": 1.0,
+      "material": null,
+      "concepts": [
+       "paintings"
+      ]
+     },
+     {
+      "orig": "Esquisse par Verlat",
+      "std": "schets",
+      "n": 1.0,
+      "material": null,
+      "concepts": [
+       "prints"
+      ]
+     },
+     {
+      "orig": "deux vases de la sociéte de gymnastique",
+      "std": "vaas, société gymanstique",
+      "n": 2.0,
+      "material": null,
+      "concepts": [
+       "vases"
+      ]
+     },
+     {
+      "orig": "cinq plats en metal ancien",
+      "std": "plaat",
+      "n": 5.0,
+      "material": "metaal, oud",
+      "concepts": [
+       "prints"
+      ]
+     }
+    ]
+   },
+   {
+    "orig": "salon du rez de chaussée",
+    "kind": "salon",
+    "value": 4200.0,
+    "items": [
+     {
+      "orig": "garnituur, tas, arabisch?",
+      "std": "garnituur, arabisch",
+      "n": 1.0,
+      "material": null,
+      "concepts": []
+     },
+     {
+      "orig": "deux petites tables",
+      "std": "tafel, klein",
+      "n": 2.0,
+      "material": null,
+      "concepts": [
+       "table"
+      ]
+     },
+     {
+      "orig": "un lustre a gaz",
+      "std": "luchter, gas",
+      "n": 1.0,
+      "material": null,
+      "concepts": [
+       "gaslight"
+      ]
+     },
+     {
+      "orig": "tapis et rideaux",
+      "std": "tapijt, gordijn",
+      "n": null,
+      "material": null,
+      "concepts": [
+       "carpet",
+       "curtains"
+      ]
+     },
+     {
+      "orig": "deux petits chaises",
+      "std": "stoel, klein",
+      "n": 2.0,
+      "material": null,
+      "concepts": [
+       "chairs"
+      ]
+     },
+     {
+      "orig": "glace de cheminée",
+      "std": "spiegel, haard",
+      "n": 1.0,
+      "material": null,
+      "concepts": [
+       "mirror"
+      ]
+     },
+     {
+      "orig": "un piano",
+      "std": "piano",
+      "n": 1.0,
+      "material": null,
+      "concepts": [
+       "piano"
+      ]
+     },
+     {
+      "orig": "garniture de cheminée",
+      "std": "garnituur, schouw",
+      "n": 1.0,
+      "material": null,
+      "concepts": [
+       "garniture"
+      ]
+     },
+     {
+      "orig": "foyer a gaz",
+      "std": "foyer, gas",
+      "n": 1.0,
+      "material": null,
+      "concepts": [
+       "openfire"
+      ]
+     },
+     {
+      "orig": "etagere a musique",
+      "std": "rek, muziek",
+      "n": 1.0,
+      "material": null,
+      "concepts": [
+       "shelves"
+      ]
+     },
+     {
+      "orig": "petit bronze 'casaque a cheval'",
+      "std": "?",
+      "n": 1.0,
+      "material": "brons",
+      "concepts": []
+     },
+     {
+      "orig": "deux terre-cuite",
+      "std": "terracotta",
+      "n": 2.0,
+      "material": null,
+      "concepts": [
+       "figurines"
+      ]
+     },
+     {
+      "orig": "deux branches en cuivre",
+      "std": "branche",
+      "n": 2.0,
+      "material": "koper",
+      "concepts": [
+       "candelabra"
+      ]
+     },
+     {
+      "orig": "petite table anecienne",
+      "std": "tafel, klein",
+      "n": 1.0,
+      "material": null,
+      "concepts": [
+       "table"
+      ]
+     },
+     {
+      "orig": "une écran",
+      "std": "scherm?",
+      "n": 1.0,
+      "material": null,
+      "concepts": [
+       "screen"
+      ]
+     },
+     {
+      "orig": "tableau equistre, portrair par ?",
+      "std": "schilderij",
+      "n": 1.0,
+      "material": null,
+      "concepts": [
+       "paintings"
+      ]
+     },
+     {
+      "orig": "tableau marcin par R. Bauduin",
+      "std": "schilderij",
+      "n": 1.0,
+      "material": null,
+      "concepts": [
+       "paintings"
+      ]
+     },
+     {
+      "orig": "deux tableaus: tete de femmes par R. Bauduin",
+      "std": "schilderij",
+      "n": 2.0,
+      "material": null,
+      "concepts": [
+       "paintings"
+      ]
+     },
+     {
+      "orig": "tableau: tete de tanaisie par de Jans",
+      "std": "schilderij",
+      "n": 1.0,
+      "material": null,
+      "concepts": [
+       "paintings"
+      ]
+     },
+     {
+      "orig": "tableau: paysage eglise par Delderenne",
+      "std": "schilderij, delderenne",
+      "n": 1.0,
+      "material": null,
+      "concepts": [
+       "paintings"
+      ]
+     },
+     {
+      "orig": "tableaux divers",
+      "std": "schilderij",
+      "n": null,
+      "material": null,
+      "concepts": [
+       "paintings"
+      ]
+     },
+     {
+      "orig": "armoires",
+      "std": "kast, kleding",
+      "n": null,
+      "material": null,
+      "concepts": [
+       "cupboard"
+      ]
+     },
+     {
+      "orig": "tableau avenue",
+      "std": "schilderij",
+      "n": 1.0,
+      "material": null,
+      "concepts": [
+       "paintings"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "key": "stuyck",
+  "year": "1880",
+  "cluster": 1,
+  "deceased": "Anna Maria Stuyck",
+  "occupation": null,
+  "partner": "Adrianus Joannes Waltherus Pols",
+  "partner_occupation": "opzichter van werken (stuwer volgens doodsregister)",
+  "street": "Van Straelenstraat",
+  "notary": "Joannes Franciscus Belloy",
+  "code": "2.1.2.-5945",
+  "reference": null,
+  "date": "1880-10-26",
+  "house": [
+   {
+    "orig": "voorkamer op het eerste verdiep",
+    "kind": "front",
+    "value": 647.0
+   },
+   {
+    "orig": "achterkamer eerste verdiep",
+    "kind": "room",
+    "value": 94.0
+   },
+   {
+    "orig": "keuken eerste verdiep",
+    "kind": "kitchen",
+    "value": 62.0
+   },
+   {
+    "orig": "kelder",
+    "kind": "cellar",
+    "value": 47.0
+   },
+   {
+    "orig": "huishoudend lijnwaad",
+    "kind": "linen",
+    "value": 124.0
+   },
+   {
+    "orig": "kleederen van den eersten verzoeker",
+    "kind": "linen",
+    "value": 194.0
+   },
+   {
+    "orig": "goud en zilverwerk",
+    "kind": "valuables",
+    "value": 284.0
+   }
+  ],
+  "rooms": [
+   {
+    "orig": "voorkamer op het eerste verdiep",
+    "kind": "front",
+    "value": 647.0,
+    "items": [
+     {
+      "orig": "ronde tafel in mahonihout met marmeren plaat",
+      "std": "tafel",
+      "n": 1.0,
+      "material": "hout, mahonie",
+      "concepts": [
+       "table"
+      ]
+     },
+     {
+      "orig": "zes mahonihouten stoelen met kussens",
+      "std": "stoel",
+      "n": 6.0,
+      "material": "hout, mahonie",
+      "concepts": [
+       "chairs"
+      ]
+     },
+     {
+      "orig": "mahonihouten legkas met marmeren plaat",
+      "std": "kast, leg",
+      "n": 1.0,
+      "material": "hout, mahonie.",
+      "concepts": [
+       "cupboard"
+      ]
+     },
+     {
+      "orig": "mahonihouten chiffonnière met marmeren",
+      "std": "chiffonnière",
+      "n": 1.0,
+      "material": "hout, mahonie.",
+      "concepts": [
+       "commode"
+      ]
+     },
+     {
+      "orig": "spiegel met vergulde lyst",
+      "std": "spiegel",
+      "n": 1.0,
+      "material": null,
+      "concepts": [
+       "mirror"
+      ]
+     },
+     {
+      "orig": "twee portretten der echtgenoten Pols",
+      "std": "portret",
+      "n": 2.0,
+      "material": null,
+      "concepts": [
+       "paintings"
+      ]
+     },
+     {
+      "orig": "twee ingelijste schildereykens",
+      "std": "schilderij",
+      "n": 2.0,
+      "material": null,
+      "concepts": [
+       "paintings"
+      ]
+     },
+     {
+      "orig": "suspension",
+      "std": "lamp, suspension",
+      "n": 1.0,
+      "material": null,
+      "concepts": [
+       "hanginglamp"
+      ]
+     },
+     {
+      "orig": "twee petrollampen",
+      "std": "lamp, petrol",
+      "n": 2.0,
+      "material": null,
+      "concepts": [
+       "lamp"
+      ]
+     },
+     {
+      "orig": "drij figuren",
+      "std": "figuur",
+      "n": 3.0,
+      "material": null,
+      "concepts": [
+       "figurines"
+      ]
+     },
+     {
+      "orig": "caraffe met zes likeurroomers",
+      "std": "karaf",
+      "n": 1.0,
+      "material": null,
+      "concepts": [
+       "glassware"
+      ]
+     },
+     {
+      "orig": "twee porcelijnen koffijserviezen",
+      "std": "servies, koffie",
+      "n": 2.0,
+      "material": "porselein",
+      "concepts": [
+       "coffee"
+      ]
+     },
+     {
+      "orig": "tapijt",
+      "std": "tapijt",
+      "n": 1.0,
+      "material": null,
+      "concepts": [
+       "carpet"
+      ]
+     },
+     {
+      "orig": "carpette",
+      "std": "karpet",
+      "n": 1.0,
+      "material": null,
+      "concepts": [
+       "carpet"
+      ]
+     },
+     {
+      "orig": "mahonihouten nachtcommode",
+      "std": "commode, nacht",
+      "n": 1.0,
+      "material": "hout, mahonie",
+      "concepts": [
+       "nightstand"
+      ]
+     },
+     {
+      "orig": "mahonihouten beddenbak",
+      "std": "bak, bed",
+      "n": 1.0,
+      "material": "hout, mahonie",
+      "concepts": [
+       "bed"
+      ]
+     },
+     {
+      "orig": "ressort",
+      "std": "ressort",
+      "n": 1.0,
+      "material": null,
+      "concepts": [
+       "bed"
+      ]
+     },
+     {
+      "orig": "twee matrassen",
+      "std": "matras",
+      "n": 2.0,
+      "material": null,
+      "concepts": [
+       "bedding"
+      ]
+     },
+     {
+      "orig": "pluimen bed",
+      "std": "bed",
+      "n": 1.0,
+      "material": "pluim",
+      "concepts": [
+       "bed",
+       "bedding"
+      ]
+     },
+     {
+      "orig": "peul",
+      "std": "peuluw",
+      "n": 1.0,
+      "material": null,
+      "concepts": [
+       "bedding"
+      ]
+     },
+     {
+      "orig": "drij oorkussens",
+      "std": "kussen, oor",
+      "n": 3.0,
+      "material": null,
+      "concepts": []
+     },
+     {
+      "orig": "drij sargien",
+      "std": "sargie",
+      "n": 3.0,
+      "material": null,
+      "concepts": [
+       "bedding"
+      ]
+     },
+     {
+      "orig": "witte sprei",
+      "std": "sprei",
+      "n": 1.0,
+      "material": null,
+      "concepts": [
+       "bedding"
+      ]
+     },
+     {
+      "orig": "drij stores",
+      "std": "gordijn, store",
+      "n": 3.0,
+      "material": null,
+      "concepts": [
+       "curtains"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "key": "pierions",
+  "year": "1880",
+  "cluster": 1,
+  "deceased": "Maria Josephina Marievock (Marievoet)",
+  "occupation": null,
+  "partner": "Franciscus Pierions",
+  "partner_occupation": "herbergier (scheepsbevrachter aldus doodsregister)",
+  "street": "Orteliuskaai",
+  "notary": "Gheysens",
+  "code": "2,1,9-5935",
+  "reference": null,
+  "date": "1880-12-07",
+  "house": [
+   {
+    "orig": "in de estaminetzaal gevende met een deur x twee ramen langs de kaai",
+    "kind": "work",
+    "value": 735.0
+   },
+   {
+    "orig": "achterkamer tegen de estaminet",
+    "kind": "room",
+    "value": 380.0
+   },
+   {
+    "orig": "kamer achter de voorgaande",
+    "kind": "room",
+    "value": 220.0
+   },
+   {
+    "orig": "vierde plaats achter",
+    "kind": "room",
+    "value": 200.0
+   },
+   {
+    "orig": "winkel gevende met drij ramen langs de spieringstraat",
+    "kind": "work",
+    "value": 160.0
+   },
+   {
+    "orig": "kelder",
+    "kind": "cellar",
+    "value": 240.0
+   },
+   {
+    "orig": "oud en zilver",
+    "kind": "valuables",
+    "value": 365.0
+   }
+  ],
+  "rooms": [
+   {
+    "orig": "in de estaminetzaal gevende met een deur x twee ramen langs de kaai",
+    "kind": "work",
+    "value": 735.0,
+    "items": [
+     {
+      "orig": "Carrambol billard met aanhorigheden",
+      "std": "biljart, carambol",
+      "n": 1.0,
+      "material": null,
+      "concepts": [
+       "billiard"
+      ]
+     },
+     {
+      "orig": "tien olmen tafels",
+      "std": "tafel",
+      "n": 10.0,
+      "material": "hout, olmen",
+      "concepts": [
+       "table"
+      ]
+     },
+     {
+      "orig": "vier x tiwntig stoelen",
+      "std": "stoel",
+      "n": 24.0,
+      "material": null,
+      "concepts": [
+       "chairs"
+      ]
+     },
+     {
+      "orig": "zestig tabourets",
+      "std": "tabouret",
+      "n": 60.0,
+      "material": null,
+      "concepts": [
+       "tabouret"
+      ]
+     },
+     {
+      "orig": "kachel",
+      "std": "kachel",
+      "n": 1.0,
+      "material": null,
+      "concepts": [
+       "stove"
+      ]
+     },
+     {
+      "orig": "negen houten kanapés en banken",
+      "std": "canapé en bank",
+      "n": 9.0,
+      "material": "hout",
+      "concepts": [
+       "sofa"
+      ]
+     },
+     {
+      "orig": "tien ingelijste printe",
+      "std": "print",
+      "n": 10.0,
+      "material": null,
+      "concepts": [
+       "prints"
+      ]
+     },
+     {
+      "orig": "twee stores x galeries",
+      "std": "gordijn, store en galerie",
+      "n": 2.0,
+      "material": null,
+      "concepts": [
+       "curtains"
+      ]
+     },
+     {
+      "orig": "zes stekjes potten",
+      "std": "pot, lucifer",
+      "n": 6.0,
+      "material": null,
+      "concepts": []
+     },
+     {
+      "orig": "toog",
+      "std": "toog",
+      "n": 1.0,
+      "material": null,
+      "concepts": [
+       "counter"
+      ]
+     },
+     {
+      "orig": "buffet x pomp",
+      "std": "buffet",
+      "n": 1.0,
+      "material": null,
+      "concepts": [
+       "buffet"
+      ]
+     },
+     {
+      "orig": "etagere voor galzen",
+      "std": "étagère",
+      "n": 1.0,
+      "material": null,
+      "concepts": [
+       "shelves"
+      ]
+     },
+     {
+      "orig": "tachentig glazen",
+      "std": "glas",
+      "n": 80.0,
+      "material": "glas",
+      "concepts": [
+       "glassware"
+      ]
+     },
+     {
+      "orig": "veertig roomers",
+      "std": "roomer",
+      "n": 40.0,
+      "material": null,
+      "concepts": [
+       "coffee"
+      ]
+     },
+     {
+      "orig": "tien caraffen",
+      "std": "karaf",
+      "n": 10.0,
+      "material": null,
+      "concepts": [
+       "glassware"
+      ]
+     },
+     {
+      "orig": "pendule",
+      "std": "pendule",
+      "n": 1.0,
+      "material": null,
+      "concepts": [
+       "pendule"
+      ]
+     },
+     {
+      "orig": "vier figuren",
+      "std": "figuur",
+      "n": 4.0,
+      "material": null,
+      "concepts": [
+       "figurines"
+      ]
+     },
+     {
+      "orig": "twee potten",
+      "std": "pot",
+      "n": 2.0,
+      "material": null,
+      "concepts": []
+     },
+     {
+      "orig": "vier spiegels",
+      "std": "spiegel",
+      "n": 4.0,
+      "material": null,
+      "concepts": [
+       "mirror"
+      ]
+     },
+     {
+      "orig": "twee kabaretten",
+      "std": "cabaret",
+      "n": 2.0,
+      "material": null,
+      "concepts": [
+       "coffee"
+      ]
+     },
+     {
+      "orig": "tinnen trifter",
+      "std": "trefter",
+      "n": 1.0,
+      "material": "tin",
+      "concepts": []
+     },
+     {
+      "orig": "verlaat",
+      "std": "verlaat",
+      "n": 1.0,
+      "material": null,
+      "concepts": []
+     },
+     {
+      "orig": "spoelbak",
+      "std": "bak, spoel",
+      "n": 1.0,
+      "material": null,
+      "concepts": []
+     },
+     {
+      "orig": "zes maten",
+      "std": "maten",
+      "n": 6.0,
+      "material": null,
+      "concepts": []
+     }
+    ]
+   },
+   {
+    "orig": "achterkamer tegen de estaminet",
+    "kind": "room",
+    "value": 380.0,
+    "items": [
+     {
+      "orig": "kleerkas",
+      "std": "kast, kleer",
+      "n": 1.0,
+      "material": null,
+      "concepts": [
+       "cupboard"
+      ]
+     },
+     {
+      "orig": "duizend cigaren",
+      "std": "sigaar",
+      "n": 1000.0,
+      "material": null,
+      "concepts": []
+     },
+     {
+      "orig": "cuisinière x aanhorigheden",
+      "std": "cuisinière",
+      "n": 1.0,
+      "material": null,
+      "concepts": [
+       "stove"
+      ]
+     },
+     {
+      "orig": "eenige schouw voorwerpen",
+      "std": "voorwerp, schouw",
+      "n": null,
+      "material": null,
+      "concepts": []
+     },
+     {
+      "orig": "zes stoelen",
+      "std": "stoel",
+      "n": 6.0,
+      "material": null,
+      "concepts": [
+       "chairs"
+      ]
+     },
+     {
+      "orig": "tafel",
+      "std": "tafel",
+      "n": 1.0,
+      "material": null,
+      "concepts": [
+       "table"
+      ]
+     },
+     {
+      "orig": "piano buffet van Berrens",
+      "std": "piano, buffet",
+      "n": 1.0,
+      "material": null,
+      "concepts": [
+       "piano"
+      ]
+     },
+     {
+      "orig": "kommode",
+      "std": "commode",
+      "n": 1.0,
+      "material": null,
+      "concepts": [
+       "commode"
+      ]
+     },
+     {
+      "orig": "porcelijnen servies",
+      "std": "servies",
+      "n": 1.0,
+      "material": "porselein",
+      "concepts": [
+       "coffee"
+      ]
+     },
+     {
+      "orig": "kapstok",
+      "std": "kapstok",
+      "n": 1.0,
+      "material": null,
+      "concepts": [
+       "coatrack"
+      ]
+     },
+     {
+      "orig": "japaansch kleinoodmeubeltje",
+      "std": "meubel, japans",
+      "n": 1.0,
+      "material": null,
+      "concepts": []
+     },
+     {
+      "orig": "eenige keukengerieven",
+      "std": "gerief, keuken",
+      "n": null,
+      "material": null,
+      "concepts": []
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "key": "kets",
+  "year": "1835",
+  "cluster": 2,
+  "deceased": "Anne Marie (Anna Maria) Kets",
+  "occupation": "handelaarster",
+  "partner": "Antoine Vanderpoorten",
+  "partner_occupation": null,
+  "street": "rue aux laine",
+  "notary": "Pissigard Ernest Joseph Simon",
+  "code": "1,1,11-163",
+  "reference": null,
+  "date": "1834-07-10",
+  "house": [
+   {
+    "orig": "Dans une chambre au rez de chaussée donnant sur la cour",
+    "kind": "room",
+    "value": 102.0
+   },
+   {
+    "orig": "Dans une chambre attenante, ayant servi de boutique donnant sur la rue",
+    "kind": "room",
+    "value": 12.0
+   },
+   {
+    "orig": "Dans une chambre au fond donnant sur la cour",
+    "kind": "room",
+    "value": 49.0
+   },
+   {
+    "orig": "Dans la cuisine",
+    "kind": "kitchen",
+    "value": 76.0
+   },
+   {
+    "orig": "Dans un petit grenier audessus de la cuisine",
+    "kind": "attic",
+    "value": 8.0
+   },
+   {
+    "orig": "Dans la cave",
+    "kind": "cellar",
+    "value": 36.0
+   },
+   {
+    "orig": "Dans une chambre au premier donnant sur la cour",
+    "kind": "room",
+    "value": 96.0
+   },
+   {
+    "orig": "Dans une chambre au premier donnant sur la rue",
+    "kind": "room",
+    "value": 130.0
+   },
+   {
+    "orig": "Dans le cabinet attenant",
+    "kind": "room",
+    "value": 46.0
+   },
+   {
+    "orig": "Dans une chambre au second donnant sur la cour",
+    "kind": "room",
+    "value": 125.0
+   },
+   {
+    "orig": "Dans une chambre attentante contre l'escalier",
+    "kind": "room",
+    "value": 10.0
+   },
+   {
+    "orig": "Dans une chambre au second donnant sur la rue",
+    "kind": "room",
+    "value": 14.0
+   },
+   {
+    "orig": "Au grenier",
+    "kind": "attic",
+    "value": 19.0
+   },
+   {
+    "orig": "Dans un petit grenier audessus",
+    "kind": "attic",
+    "value": 8.0
+   },
+   {
+    "orig": "Linges et hardes",
+    "kind": "linen",
+    "value": 460.0
+   },
+   {
+    "orig": "Verrerie et cristeaux",
+    "kind": "other",
+    "value": 29.0
+   },
+   {
+    "orig": "Marchandises",
+    "kind": "work",
+    "value": 1050.0
+   },
+   {
+    "orig": "Argenterie",
+    "kind": "valuables",
+    "value": 524.33
+   }
+  ],
+  "rooms": [
+   {
+    "orig": "Dans une chambre au premier donnant sur la rue",
+    "kind": "room",
+    "value": 130.0,
+    "items": [
+     {
+      "orig": "un prie-Dieu en bois de chêne",
+      "std": "stoel, kerk",
+      "n": 1.0,
+      "material": "hout, eiken",
+      "concepts": [
+       "priedieu"
+      ]
+     },
+     {
+      "orig": "une table de nuit",
+      "std": "tafel, nacht",
+      "n": 1.0,
+      "material": null,
+      "concepts": [
+       "nightstand"
+      ]
+     },
+     {
+      "orig": "un bureau",
+      "std": "bureau",
+      "n": 1.0,
+      "material": null,
+      "concepts": [
+       "secretaire"
+      ]
+     },
+     {
+      "orig": "une table",
+      "std": "tafel",
+      "n": 1.0,
+      "material": null,
+      "concepts": [
+       "table"
+      ]
+     },
+     {
+      "orig": "trois chaises",
+      "std": "stoel",
+      "n": 3.0,
+      "material": null,
+      "concepts": [
+       "chairs"
+      ]
+     },
+     {
+      "orig": "une toilette",
+      "std": "toilet",
+      "n": 1.0,
+      "material": null,
+      "concepts": [
+       "washstand"
+      ]
+     },
+     {
+      "orig": "vingt tasses … en porcelaine",
+      "std": "tas",
+      "n": 20.0,
+      "material": "porselein",
+      "concepts": [
+       "coffee"
+      ]
+     },
+     {
+      "orig": "vingt soucoupes en porcelaine",
+      "std": "kop, soep",
+      "n": 20.0,
+      "material": "porselein",
+      "concepts": [
+       "coffee"
+      ]
+     },
+     {
+      "orig": "quelques plats… en fayence",
+      "std": "schotel",
+      "n": null,
+      "material": "faience",
+      "concepts": [
+       "plates"
+      ]
+     },
+     {
+      "orig": "(quelques) assiettes… en fayence",
+      "std": "talloor",
+      "n": null,
+      "material": "faience",
+      "concepts": [
+       "plates"
+      ]
+     },
+     {
+      "orig": "soupière en fayence",
+      "std": "pot, soep",
+      "n": 1.0,
+      "material": "faience",
+      "concepts": []
+     },
+     {
+      "orig": "un matelas en laine corin",
+      "std": "matras",
+      "n": 1.0,
+      "material": "wol",
+      "concepts": [
+       "bedding"
+      ]
+     },
+     {
+      "orig": "un lit de plumes",
+      "std": "bed",
+      "n": 1.0,
+      "material": "pluim",
+      "concepts": [
+       "bed",
+       "bedding"
+      ]
+     },
+     {
+      "orig": "un oreiller",
+      "std": "kussen",
+      "n": 1.0,
+      "material": null,
+      "concepts": []
+     },
+     {
+      "orig": "deux rideaux d'alcove",
+      "std": "gordijn, alkoof",
+      "n": 2.0,
+      "material": null,
+      "concepts": [
+       "bedcurtain"
+      ]
+     },
+     {
+      "orig": "deux idem de fenetre (rideaux)",
+      "std": "gordijn",
+      "n": 2.0,
+      "material": null,
+      "concepts": [
+       "curtains"
+      ]
+     }
+    ]
+   },
+   {
+    "orig": "Dans une chambre au rez de chaussée donnant sur la cour",
+    "kind": "room",
+    "value": 102.0,
+    "items": [
+     {
+      "orig": "une table ovale recouverte en toile cirée",
+      "std": "tafel",
+      "n": 1.0,
+      "material": ".toileciree",
+      "concepts": [
+       "table"
+      ]
+     },
+     {
+      "orig": "un tapis de table",
+      "std": "tapijt, tafel",
+      "n": 1.0,
+      "material": null,
+      "concepts": [
+       "tablecloth"
+      ]
+     },
+     {
+      "orig": "dix chaises",
+      "std": "stoel",
+      "n": 10.0,
+      "material": null,
+      "concepts": [
+       "chairs"
+      ]
+     },
+     {
+      "orig": "un buffet sécrétaire antique incrusté",
+      "std": "buffet secretaire",
+      "n": 1.0,
+      "material": null,
+      "concepts": [
+       "buffet"
+      ]
+     },
+     {
+      "orig": "une commode en bois de chêne",
+      "std": "commode",
+      "n": 1.0,
+      "material": "hout, eiken",
+      "concepts": [
+       "commode"
+      ]
+     },
+     {
+      "orig": "une glace",
+      "std": "spiegel",
+      "n": 1.0,
+      "material": null,
+      "concepts": [
+       "mirror"
+      ]
+     },
+     {
+      "orig": "trois cannes",
+      "std": "kan",
+      "n": 3.0,
+      "material": null,
+      "concepts": []
+     },
+     {
+      "orig": "une sonnette",
+      "std": "bel",
+      "n": 1.0,
+      "material": null,
+      "concepts": []
+     },
+     {
+      "orig": "un plateau en fer blanc (avec service à café et thé)",
+      "std": "schaal",
+      "n": 1.0,
+      "material": "blik",
+      "concepts": [
+       "plates"
+      ]
+     },
+     {
+      "orig": "service à café et thé (bij plateau en fer blanc)",
+      "std": "servies, koffie en thee",
+      "n": 1.0,
+      "material": ".blik",
+      "concepts": [
+       "coffee"
+      ]
+     },
+     {
+      "orig": "deux grands…rideaux",
+      "std": "gordijn",
+      "n": 2.0,
+      "material": null,
+      "concepts": [
+       "curtains"
+      ]
+     },
+     {
+      "orig": "quatre petits rideaux",
+      "std": "gordijn",
+      "n": 4.0,
+      "material": null,
+      "concepts": [
+       "curtains"
+      ]
+     },
+     {
+      "orig": "une chaufferette",
+      "std": "komfoor",
+      "n": 1.0,
+      "material": null,
+      "concepts": []
+     },
+     {
+      "orig": "une boîte à thé en cuivre",
+      "std": "doos, thee",
+      "n": 1.0,
+      "material": "koper",
+      "concepts": []
+     }
+    ]
+   }
+  ]
+ }
+]
