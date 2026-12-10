@@ -3,3 +3,10 @@
 .DS_Store
 __pycache__/
 *.pyc
+
+# Raw probate database stays private; only derived figures are published
+*.mdb
+*.accdb
+*.laccdb
+*.ldb
+data/raw/
