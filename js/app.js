@@ -176,13 +176,13 @@ function renderRoom(opts = {}) {
   const pl = PLATES[key];
   const no = PLATE_NO(y, c);
   const nRooms = DATA.rooms_n[y][c];
-  $('#plate-caption').innerHTML = `<span class="pl">Plate <span class="roman">${PLATE_ROMAN[no - 1]}</span> · Cluster <span class="roman">${ROMAN[c]}</span> · ${y}</span><span class="ttl">${esc(pl.title)}</span><span class="src">Composite of ${nRooms} representative rooms; objects recorded in at least ${t === 33 ? 'one in three' : `${t} per cent`} of them. Architecture and arrangement are illustrative.</span>`;
-  $('#stage').setAttribute('aria-label', `Plate ${no}: a composite ${y} room of cluster ${ROMAN[c]}, ${pl.title}`);
+  $('#plate-caption').innerHTML = `<span class="pl">Room <span class="roman">${PLATE_ROMAN[no - 1]}</span> · Cluster <span class="roman">${ROMAN[c]}</span> · ${y}</span><span class="ttl">${esc(pl.title)}</span><span class="src">Composite of ${nRooms} representative rooms; objects recorded in at least ${t === 33 ? 'one in three' : `${t} per cent`} of them. Architecture and arrangement are illustrative.</span>`;
+  $('#stage').setAttribute('aria-label', `Room ${no}: a composite ${y} room of cluster ${ROMAN[c]}, ${pl.title}`);
 
   // commentary
   const rt = ROOMTYPES[y][c];
   const kinds = Object.entries(rt.kinds).sort((a, b) => b[1] - a[1]).map(([k, n]) => `${n} ${ROOM_KIND[k] || k}`).join(', ');
-  $('#commentary').innerHTML = `<p class="plate-kicker">Plate ${PLATE_ROMAN[no - 1]} · Cluster ${ROMAN[c]} · ${y}</p><h3 class="plate-title" style="border:0;color:var(--ink);font-variant-caps:normal;letter-spacing:0;font-size:1.35rem;padding:0">${esc(pl.title)}</h3>`
+  $('#commentary').innerHTML = `<p class="plate-kicker">Room ${PLATE_ROMAN[no - 1]} · Cluster ${ROMAN[c]} · ${y}</p><h3 class="plate-title" style="border:0;color:var(--ink);font-variant-caps:normal;letter-spacing:0;font-size:1.35rem;padding:0">${esc(pl.title)}</h3>`
     + pl.text.map((p) => `<p>${p}</p>`).join('')
     + `<p class="basis">Representative rooms: ${kinds}.</p>`;
 
@@ -256,7 +256,7 @@ function inventoryText(y, c, room) {
     const mats = Object.keys(p.materials || {}).slice(0, 2).map(cleanMat).join('; ');
     return `<li>${n ? n.charAt(0).toUpperCase() + n.slice(1) : ''}${n ? o.en.toLowerCase() : o.en} <span class="nl">(${esc(o.nl)})</span>${mats ? ` <span class="gl">— recorded as ${esc(mats)}</span>` : ''} <span class="gl">· ${pct(p.share)}% of rooms</span></li>`;
   });
-  return `<p class="inv-head">Plate ${PLATE_ROMAN[PLATE_NO(y, c) - 1]} · Cluster ${ROMAN[c]} · ${y}</p><p class="inv-warn">Composite reconstruction: not a transcription of any inventory. Each line is an object recorded in at least ${state.t} per cent of the cluster’s representative rooms, with the materials the notaries most often noted.</p><ol>${items.join('')}</ol>`;
+  return `<p class="inv-head">Room ${PLATE_ROMAN[PLATE_NO(y, c) - 1]} · Cluster ${ROMAN[c]} · ${y}</p><p class="inv-warn">Composite reconstruction: not a transcription of any inventory. Each line is an object recorded in at least ${state.t} per cent of the cluster’s representative rooms, with the materials the notaries most often noted.</p><ol>${items.join('')}</ol>`;
 }
 const GROUP_ORDER = Object.keys(GROUP_NAMES);
 function order(id) { return GROUP_ORDER.indexOf(OBJ[id].group) * 100 + DATA.objects.findIndex((o) => o.id === id); }
@@ -280,7 +280,7 @@ function openSheet(id, keep = false) {
   const a4 = o.a4 || {};
   let h = `<p class="kicker">${esc(GROUP_NAMES[o.group] || '')}</p><h2 id="sheet-title">${esc(o.en)}</h2><p class="term">${esc(o.nl)}</p>`;
   if (here) {
-    h += `<p>In Plate ${PLATE_ROMAN[PLATE_NO(y, c) - 1]} (Cluster ${ROMAN[c]}, ${y}) this object was recorded in <b>${pct(here.share)} per cent</b> of the representative rooms (${here.rooms} of ${DATA.rooms_n[y][c]})${here.count > 1 ? `, usually ${words(here.count)} to a room` : ''}.</p>`;
+    h += `<p>In Room ${PLATE_ROMAN[PLATE_NO(y, c) - 1]} (Cluster ${ROMAN[c]}, ${y}) this object was recorded in <b>${pct(here.share)} per cent</b> of the representative rooms (${here.rooms} of ${DATA.rooms_n[y][c]})${here.count > 1 ? `, usually ${words(here.count)} to a room` : ''}.</p>`;
     const m = Object.entries(here.materials || {});
     if (m.length) h += `<p class="note">Materials noted: ${m.map(([k, n]) => `<i>${esc(cleanMat(k))}</i> (${n})`).join(', ')}.</p>`;
     if (here.orig?.length) h += `<p class="orig">As the notaries wrote it: ${here.orig.slice(0, 5).map((w) => `<span>${esc(w)}</span>`).join('; ')}.</p>`;
@@ -390,7 +390,7 @@ function buildPlates() {
     html += `<div class="rowhead">Cluster <span class="roman">${ROMAN[c]}</span></div>`;
     for (const y of YEARS) {
       const no = PLATE_NO(y, c);
-      html += `<a class="thumb" href="${plateHash(y, c, 33)}" data-y="${y}" data-c="${c}"><svg class="plate-svg" aria-hidden="true"></svg><span class="cap"><span class="n">Plate ${PLATE_ROMAN[no - 1]}</span><span class="t">${esc(PLATES[`${y}-${c}`].title)}</span></span></a>`;
+      html += `<a class="thumb" href="${plateHash(y, c, 33)}" data-y="${y}" data-c="${c}"><svg class="plate-svg" aria-hidden="true"></svg><span class="cap"><span class="n">Room ${PLATE_ROMAN[no - 1]}</span><span class="t">${esc(PLATES[`${y}-${c}`].title)}</span></span></a>`;
     }
   }
   g.innerHTML = html;

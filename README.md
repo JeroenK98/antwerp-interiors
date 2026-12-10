@@ -7,10 +7,10 @@ Nine reconstructed front rooms from 435 Antwerp probate inventories: three mater
 | Path | Contents |
 |---|---|
 | `index.html`, `css/`, `js/` | The site: static HTML, CSS and ES modules, no build step |
-| `js/geom.js` | One-point perspective engine for the plates |
+| `js/geom.js` | One-point perspective engine for the room drawings |
 | `js/shell.js`, `js/objects.js` | Room architecture and the drawn object library |
 | `js/compose.js` | Turns the data for one cluster and year into a furnished room |
-| `js/content.js` | Plate commentaries and archive-room texts |
+| `js/content.js` | Room commentaries and archive-room texts |
 | `data/` | Derived, aggregate figures only (see below) |
 | `scripts/` | The Python pipeline that produces `data/` from the probate databases |
 
@@ -39,4 +39,4 @@ python3 scripts/build_clusters.py
 
 ## Licence
 
-Code: MIT (see `LICENSE`). Text, plate drawings and derived data: © Jeroen Kole, all rights reserved. EB Garamond: SIL Open Font Licence (`assets/fonts/OFL.txt`).
+Code: MIT (see `LICENSE`). Text, room drawings and derived data: © Jeroen Kole, all rights reserved. EB Garamond: SIL Open Font Licence (`assets/fonts/OFL.txt`).

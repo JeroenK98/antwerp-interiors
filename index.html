@@ -27,7 +27,7 @@
         <li><a href="#prologue">Prologue</a></li>
         <li><a href="#clusters">Households</a></li>
         <li><a href="#room">The room</a></li>
-        <li><a href="#plates">Nine plates</a></li>
+        <li><a href="#plates">Nine rooms</a></li>
         <li><a href="#archive">From the archive</a></li>
         <li><a href="#method">Method</a></li>
       </ul>
@@ -129,7 +129,7 @@
         </div>
         <div style="display:flex;gap:1.2rem;flex-wrap:wrap">
           <label class="toggle"><input type="checkbox" id="inv-toggle"> As an inventory</label>
-          <button class="linkbtn" id="copy-link" type="button">Copy link to this plate</button>
+          <button class="linkbtn" id="copy-link" type="button">Copy link to this room</button>
         </div>
       </div>
     </div>
@@ -152,7 +152,7 @@
 <section class="section" id="plates" aria-labelledby="h-plates">
   <header class="chapter-head">
     <span class="num">Overview</span>
-    <h2 id="h-plates">The nine plates</h2>
+    <h2 id="h-plates">The nine rooms</h2>
     <p class="dek">Read across a row to follow one cluster through time; read down a column to compare households in one year</p>
   </header>
   <div class="plates-grid" id="plates-grid"></div>
@@ -209,7 +209,7 @@
     <div class="table-wrap"><table class="data" id="roomtypes"></table></div>
 
     <h3>Which objects enter the room</h3>
-    <p class="noindent">The roughly 1,700 standardised terms recorded in these rooms are grouped into 75 drawable objects, so that a <i>stoel</i>, a <i>stoel, kamer-</i> and a <i>matten stoel</i> all count as chairs. An object is drawn when it was recorded in at least the chosen share of the cluster’s representative rooms. The default is one room in three; the control below each plate sets it at a quarter or a half instead. Quantities are the median number found in the rooms that held the object, and wood and upholstery follow the materials the notary recorded there.</p>
+    <p class="noindent">The roughly 1,700 standardised terms recorded in these rooms are grouped into 75 drawable objects, so that a <i>stoel</i>, a <i>stoel, kamer-</i> and a <i>matten stoel</i> all count as chairs. An object is drawn when it was recorded in at least the chosen share of the cluster’s representative rooms. The default is one room in three; the control below the drawing sets it at a quarter or a half instead. Quantities are the median number found in the rooms that held the object, and wood and upholstery follow the materials the notary recorded there.</p>
     <p>Every percentage on this site is one of two kinds, and each is labelled. <em>In the room</em> figures are shares of representative rooms, computed from the probate databases. <em>Household</em> figures are the ownership shares of Appendix 4 of the thesis: the share of households that owned at least one, anywhere in the house. The two differ for good reason. A household that owned a pendule did not always keep it in the front room.</p>
 
     <h3>What is interpretation</h3>
@@ -217,7 +217,7 @@
     <p>The years are never interpolated. There are three samples, so there are three rooms per cluster; the slider stops only at 1835, 1880 and 1912.</p>
 
     <h3>The 1912 inventories</h3>
-    <p class="noindent">The 1912 notaries recorded less detail than their predecessors. They bundled inexpensive goods into single lots (<i>eenige keukengerieven</i>, <i>divers objets</i>), and the mean number of objects recorded per household fell from 194 in 1835 and 164 in 1880 to 93. When an object seems to vanish in 1912, especially cheap things such as candlesticks, prints or crockery, it may be under-recorded rather than abandoned. The plates for 1912 carry this caveat; a lower threshold shows more of what was there.</p>
+    <p class="noindent">The 1912 notaries recorded less detail than their predecessors. They bundled inexpensive goods into single lots (<i>eenige keukengerieven</i>, <i>divers objets</i>), and the mean number of objects recorded per household fell from 194 in 1835 and 164 in 1880 to 93. When an object seems to vanish in 1912, especially cheap things such as candlesticks, prints or crockery, it may be under-recorded rather than abandoned. The 1912 rooms carry this caveat; a lower threshold shows more of what was there.</p>
 
     <h3>Data and reproducibility</h3>
     <p class="noindent">The derived figures behind every room are published with this site: <a href="data/objects.json">objects.json</a> (room-level presence, counts and materials per cluster and year), <a href="data/appendix4.json">appendix4.json</a> (the household figures of Tables A4.1–A4.3), <a href="data/clusters.json">clusters.json</a>, <a href="data/archive_rooms.json">archive_rooms.json</a>, and a <a href="data/validation.md">validation report</a> comparing the databases with Appendix 4. The scripts that produce them are in the <a href="https://github.com/JeroenK98/antwerp-interiors">repository</a>. The databases themselves contain personal data and are not published.</p>
@@ -234,9 +234,9 @@
     <p class="noindent">This site accompanies the doctoral thesis <i>Escaping Inequality? Domesticity in Nineteenth-Century Antwerp (1834–1912)</i> by Jeroen Kole, University of Antwerp, supervised by Bruno Blondé, Ilja Van Damme and Ellen Saelens. The 1835 and 1880 samples build on the inventory work of Britt Denis. The inventories are held by the Rijksarchief Beveren (State Archives in Belgium).</p>
     <h3>How to cite</h3>
     <p class="cite noindent">Kole, Jeroen. <i>Antwerp Interiors, 1835 · 1880 · 1912</i>. Website accompanying the doctoral thesis <i>Escaping Inequality? Domesticity in Nineteenth-Century Antwerp (1834–1912)</i>. University of Antwerp, 2027. https://jeroenk98.github.io/antwerp-interiors/</p>
-    <p>To cite a single room, use the link from <span class="sc">Copy link to this plate</span>; it records the year, the cluster and the threshold.</p>
+    <p>To cite a single room, use the link from <span class="sc">Copy link to this room</span>; it records the year, the cluster and the threshold.</p>
     <h3>Making</h3>
-    <p class="noindent">Set in EB Garamond by Georg Duffner and Octavio Pardo (SIL Open Font Licence). The plates are drawn in the browser as vector graphics from the data, in one-point perspective, with no photographs or generated images. There are no trackers, cookies or third-party requests. Text and drawings © Jeroen Kole, all rights reserved; code under the MIT licence.</p>
+    <p class="noindent">Set in EB Garamond by Georg Duffner and Octavio Pardo (SIL Open Font Licence). The rooms are drawn in the browser as vector graphics from the data, in one-point perspective, with no photographs or generated images. There are no trackers, cookies or third-party requests. Text and drawings © Jeroen Kole, all rights reserved; code under the MIT licence.</p>
   </div>
 </section>
 
