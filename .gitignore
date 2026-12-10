@@ -1,0 +1,5 @@
+# Thesis manuscript stays private until (and unless) the author decides otherwise
+*.pdf
+.DS_Store
+__pycache__/
+*.pyc
