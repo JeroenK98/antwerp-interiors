@@ -10,3 +10,6 @@ __pycache__/
 *.laccdb
 *.ldb
 data/raw/
+
+# Cluster variable workbooks (raw research data)
+*.xlsx
